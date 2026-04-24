@@ -1,0 +1,1005 @@
+{
+  "modul": 2,
+  "questions": [
+    {
+      "question": "Peran AI dalam proses desain modern adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menggantikan desainer sepenuhnya",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menjadi creative partner untuk mempercepat proses ideasi dan wireframing",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Membuat desain final tanpa revisi",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menentukan keputusan bisnis",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Meski AI membantu, apa yang tetap penting dilakukan desainer?",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghapus output AI",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mengkurasi elemen visual agar tetap estetis",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengatur server website",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat kode pemrograman",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Output AI tidak boleh digunakan jika…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Terlalu kaku dan tidak sesuai brand",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengikuti grid",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Warna sudah sesuai",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Spacing cukup",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Tahap awal sebelum membuat UI disebut…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Coding",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Ideasi",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Hosting",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Contouring",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Dalam ideasi, target pengguna dibutuhkan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menentukan harga produk",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menentukan arah visual dan tone desain",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menentukan kecepatan server",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menentukan ukuran file",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Moodboard digital biasanya digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengatur animasi",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mengumpulkan referensi gaya visual",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menguji SEO",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menentukan hosting",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Ideasi bertujuan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghasilkan konsep desain awal",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengembangkan backend",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menguji domain",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Memperbaiki SEO",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Prompt ideasi yang tepat berisi…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tema, target user, gaya visual",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Harga domain",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Struktur database",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Hosting yang digunakan",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Contoh output AI dari prompt ideasi adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Clean Tech Minimal",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Login Page",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Error 404",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Sitemap basic",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Moodboard AI membantu menghasilkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Palet warna dan ilustrasi sesuai gaya",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Server configuration",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Database index",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Email autoresponder",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Dalam ideasi, desainer harus…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengabaikan hasil AI",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menggabungkan referensi visual menjadi arah desain",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus warna",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menentukan kode CSS",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Gaya visual minimalis biasanya ditandai dengan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Elemen banyak dan kompleks",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Warna ramai",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Elemen sederhana dan ruang lega",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Banyak dekorasi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Tone warna ditentukan pada tahap…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Coding",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Ideasi",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Deployment",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Pengujian server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Hasil brainstorming konsep biasanya berbentuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Gaya visual dan narasi",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "File hosting",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Query database",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Script server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Struktur visual meliputi…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Sitemap dan wireframe",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Database",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "SEO on-page",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Video rendering",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Sitemap digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menyusun struktur halaman",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menentukan palet warna",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengatur animasi",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengubah ukuran font",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Prompt untuk sitemap yang benar: \"Buatkan sitemap website berita…\" menghasilkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Home, Kategori, Detail, Profil, Login",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Error",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "CSS Template",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Hosting pilihan",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Wireframe adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Desain final",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Rangka layout dasar sebelum visual detail",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Video animasi",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Struktur server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Wireframe low-fidelity biasanya menampilkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Grid dasar dan susunan elemen",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Foto HD",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Warna final",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Animasi interaktif",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI dapat membuat wireframe berdasarkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Prompt terstruktur",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Kecepatan server",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Informasi hosting",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tampilan akhir",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Sitemap membantu desainer untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memahami hubungan antar halaman",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menentukan warna",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengatur hosting",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengisi konten blog",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Layout awal pada wireframe biasanya berisi…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Header, hero, card, footer",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "File server",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Database system",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Chatbot script",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Wireframe digunakan sebelum…",
+      "options": [
+        {
+          "label": "a",
+          "text": "high-fidelity design",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "brainstorming",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "hosting",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "domain setup",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Sitemap yang terlalu rumit berdampak pada…",
+      "options": [
+        {
+          "label": "a",
+          "text": "User bingung",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Warna menjadi cerah",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Layout responsif",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Font berubah otomatis",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Palet warna harmonis dapat menggunakan skema…",
+      "options": [
+        {
+          "label": "a",
+          "text": "RGB Cycles",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Analogous, complementary, triadic",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Database tree",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "CSS reset",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Monochromatic berarti…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Satu warna dengan berbagai variasi shade",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Tiga warna kontras",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Dua warna bertabrakan",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Warna acak",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI dapat memberikan rekomendasi palet warna, tetapi desainer harus…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menyesuaikan dengan brand",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengabaikannya",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menambah warna sebanyak mungkin",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menghilangkan kontras",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kontras warna sangat penting untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Aksesibilitas dan keterbacaan",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Jumlah database",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Kecepatan hosting",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "SEO",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Jumlah font ideal dalam satu desain adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "5–6 font",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "1–2 font",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "2–3 font maksimal",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "10 font",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Font heading biasanya menggunakan gaya yang…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Lebih bold dan besar",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Kecil dan samar",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Sama seperti body",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Dekoratif berlebihan",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kombinasi font yang direkomendasikan AI biasanya adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Poppins + Inter",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Comic Sans + Impact",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Courier + Papyrus",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Times + Wingdings",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Spacing bertujuan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memberi napas visual dan keteraturan",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menambah server",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengganti warna otomatis",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Memperbesar file",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Sistem spacing modern menggunakan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "16-point grid",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "8-point grid system",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "3-point grid",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "2-point spacing",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Section padding yang umum pada desain clean adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "4px",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "64–96px",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "8px",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "600px",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Line-height yang direkomendasikan AI untuk teks adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "50%",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "90%",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "150–170%",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "300%",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Desainer perlu mengkurasi spacing AI dengan memastikan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tidak terlalu padat atau longgar",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Tidak menggunakan grid",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Warna berubah otomatis",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Banyak dekorasi ditambahkan",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Urutan workflow optimal adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Ideasi → Sitemap → Wireframe → Style → Kurasi → High-Fidelity",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "High-Fidelity → Sitemap → Coding",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Hosting → Sitemap → Warna",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Warna → Coding → Ideasi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kurasi manual dilakukan terutama untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menjaga konsistensi dan proporsi visual",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghapus semua elemen",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menghilangkan warna",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat database",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Saat AI memberi hasil wireframe, desainer harus…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menyesuaikannya dengan prinsip visual dan kebutuhan brand",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Memakai tanpa revisi",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menghapus semua elemen",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengubah menjadi coding langsung",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kesimpulan utama dari materi ini adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "AI cukup untuk membuat desain final",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Kolaborasi manusia + AI menghasilkan proses desain yang cepat dan tetap estetis",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Desainer tidak lagi diperlukan",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Warna tidak penting dalam desain",
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}

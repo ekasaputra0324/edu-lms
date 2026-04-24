@@ -1,0 +1,52 @@
+{
+  "title": "Quiz Modul 3 - NIB",
+  "description": "Quiz tentang Nomor Induk Berusaha (NIB)",
+  "time_limit_minutes": 10,
+  "questions": [
+    {
+      "question": "Apa yang dimaksud dengan NIB (Nomor Induk Berusaha)?",
+      "options": [
+        { "label": "A", "text": "Nomor pajak usaha yang diberikan oleh Kementerian Keuangan", "is_correct": false },
+        { "label": "B", "text": "Identitas resmi usaha yang diterbitkan melalui sistem OSS", "is_correct": true },
+        { "label": "C", "text": "Nomor izin perdagangan dari Dinas Perdagangan", "is_correct": false },
+        { "label": "D", "text": "Nomor registrasi koperasi di Kementerian Koperasi", "is_correct": false }
+      ]
+    },
+    {
+      "question": "NIB sering disebut sebagai \"KTP Usaha\" karena\u2026",
+      "options": [
+        { "label": "A", "text": "Memiliki masa berlaku seumur hidup", "is_correct": false },
+        { "label": "B", "text": "Menjadi identitas resmi usaha dan dasar untuk izin lain", "is_correct": true },
+        { "label": "C", "text": "Hanya digunakan untuk usaha besar", "is_correct": false },
+        { "label": "D", "text": "Menjadi syarat untuk membayar pajak usaha", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Dokumen apa saja yang digantikan oleh NIB?",
+      "options": [
+        { "label": "A", "text": "TDP, API, dan Akses Kepabeanan", "is_correct": true },
+        { "label": "B", "text": "NPWP, SIUP, dan SITU", "is_correct": false },
+        { "label": "C", "text": "Surat Izin Lokasi dan Surat Domisili", "is_correct": false },
+        { "label": "D", "text": "IMB dan izin lingkungan", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Manfaat utama memiliki NIB bagi pelaku usaha adalah\u2026",
+      "options": [
+        { "label": "A", "text": "Membebaskan dari kewajiban pajak", "is_correct": false },
+        { "label": "B", "text": "Memberikan akses ke permodalan, program pemerintah, dan legalitas usaha", "is_correct": true },
+        { "label": "C", "text": "Menggantikan laporan keuangan tahunan", "is_correct": false },
+        { "label": "D", "text": "Menjamin keuntungan usaha setiap bulan", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Bagaimana prosedur penerbitan NIB melalui OSS berbasis risiko?",
+      "options": [
+        { "label": "A", "text": "Registrasi \u2192 Verifikasi data \u2192 Bayar retribusi \u2192 Terbit NIB", "is_correct": false },
+        { "label": "B", "text": "Registrasi \u2192 Perjanjian usaha \u2192 Tanda tangan pejabat \u2192 Terbit NIB", "is_correct": false },
+        { "label": "C", "text": "Registrasi \u2192 Pengisian Data Usaha \u2192 Penentuan KBLI \u2192 Klasifikasi Risiko Usaha \u2192 Terbit NIB", "is_correct": true },
+        { "label": "D", "text": "Registrasi \u2192 Mengajukan proposal usaha \u2192 Menunggu persetujuan \u2192 Terbit NIB", "is_correct": false }
+      ]
+    }
+  ]
+}

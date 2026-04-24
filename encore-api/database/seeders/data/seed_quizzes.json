@@ -1,0 +1,58 @@
+[
+    {
+        "id": 3,
+        "title": "Quiz: Machine Learning Fundamentals",
+        "description": "Uji pemahaman kamu tentang dasar-dasar Machine Learning. Jawab minimal 70% untuk lulus.",
+        "time_limit_minutes": 15,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 4,
+        "title": "Quiz Modul 1",
+        "description": "Kumpulan soal pilihan ganda untuk menguji pemahaman materi Modul 1 - Prinsip Dasar UI\/UX.",
+        "time_limit_minutes": 30,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 5,
+        "title": "Quiz Modul 2",
+        "description": "Kumpulan soal pilihan ganda untuk menguji pemahaman materi Modul 2 - Ideasi & Struktur Visual.",
+        "time_limit_minutes": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 6,
+        "title": "Quiz Modul 3",
+        "description": "Kumpulan soal pilihan ganda untuk menguji pemahaman materi Modul 3 - Designing Prototype.",
+        "time_limit_minutes": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 7,
+        "title": "Quiz Modul 4",
+        "description": "Kumpulan soal pilihan ganda untuk menguji pemahaman materi Modul 4 - Development Environment.",
+        "time_limit_minutes": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 8,
+        "title": "Quiz Modul 5",
+        "description": "Kumpulan soal pilihan ganda untuk menguji pemahaman materi Modul 5 - Convert Design to Code.",
+        "time_limit_minutes": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 9,
+        "title": "Quiz Modul 6",
+        "description": "Kumpulan soal pilihan ganda untuk menguji pemahaman materi Modul 6 - Deploy & Optimize.",
+        "time_limit_minutes": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    }
+]

@@ -1,0 +1,282 @@
+[
+    {
+        "id": 1,
+        "video_id": 7,
+        "name": "Outline Course",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/intro-outline.pdf",
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 2,
+        "video_id": 7,
+        "name": "Pengantar Program",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/intro-pengantar.pdf",
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 3,
+        "video_id": 7,
+        "name": "Silabus Pelatihan",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/intro-silabus.pdf",
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 4,
+        "video_id": 7,
+        "name": "Dosen Pengajar",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/intro-dosen.pdf",
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 5,
+        "video_id": 7,
+        "name": "Daftar Referensi",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/intro-referensi.pdf",
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 6,
+        "video_id": 7,
+        "name": "Informasi Kontak",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/intro-kontak.pdf",
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 7,
+        "video_id": 7,
+        "name": "Mind Mapping Introduction",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/intro-mindmap.pdf",
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 8,
+        "video_id": 8,
+        "name": "PPT Modul 1 - Prinsip Dasar UI\/UX",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul1-ppt.pptx",
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 9,
+        "video_id": 8,
+        "name": "Materi Modul 1 (PDF)",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul1-materi.pdf",
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 10,
+        "video_id": 8,
+        "name": "Mind Mapping Modul 1",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul1-mindmap.png",
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 11,
+        "video_id": 9,
+        "name": "PPT Modul 2 - Ideasi & Struktur Visual",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul2-ppt.pptx",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 12,
+        "video_id": 9,
+        "name": "Materi Modul 2 (PDF)",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul2-materi.pdf",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 13,
+        "video_id": 9,
+        "name": "Mind Mapping Modul 2",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul2-mindmap.jpg",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 14,
+        "video_id": 11,
+        "name": "PPT Modul 3 - Designing Prototype",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul3-ppt.pptx",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 15,
+        "video_id": 11,
+        "name": "Materi Modul 3 (PDF)",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul3-materi.pdf",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 16,
+        "video_id": 11,
+        "name": "Mind Mapping Modul 3",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul3-mindmap.png",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 17,
+        "video_id": 12,
+        "name": "PPT Materi 1 - Overview Dev Environment",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul4-m1-ppt.pptx",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 18,
+        "video_id": 12,
+        "name": "Materi Modul 4 (PDF)",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul4-materi.pdf",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 19,
+        "video_id": 12,
+        "name": "Mind Mapping Modul 4",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul4-mindmap.png",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 20,
+        "video_id": 13,
+        "name": "PPT Materi 2 - Instalasi VS Code",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul4-m2-ppt.pptx",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 21,
+        "video_id": 14,
+        "name": "PPT Git & GitHub Setup Part 1",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul4-m3-ppt-part1.pptx",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 22,
+        "video_id": 14,
+        "name": "PPT Git Commands & First Repository Part 2",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul4-m3-ppt-part2.pptx",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 23,
+        "video_id": 15,
+        "name": "PPT Introduction HTML, CSS, JavaScript",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul5-m1-ppt.pptx",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 24,
+        "video_id": 15,
+        "name": "Materi Modul 5 (PDF)",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul5-materi.pdf",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 25,
+        "video_id": 15,
+        "name": "Mind Mapping Modul 5",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul5-mindmap.png",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 26,
+        "video_id": 16,
+        "name": "PPT Deployment & Hosting",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul6-m1-ppt.pptx",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 27,
+        "video_id": 16,
+        "name": "Materi Modul 6 (PDF)",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul6-materi.pdf",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 28,
+        "video_id": 16,
+        "name": "Mind Mapping Modul 6",
+        "type": "file",
+        "url": null,
+        "file": "teaching-materials\/design-to-web\/modul6-mindmap.png",
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    }
+]

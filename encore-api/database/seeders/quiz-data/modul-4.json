@@ -1,0 +1,1005 @@
+{
+  "modul": 4,
+  "questions": [
+    {
+      "question": "Development environment digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mendesain UI",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menulis dan menjalankan kode",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Membuat animasi",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengedit video",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "VS Code termasuk jenis…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Graphic design software",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Code editor",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Database system",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Browser engine",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Version control digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghapus kode yang salah",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menyimpan dan melacak perubahan kode",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengembangkan UI secara otomatis",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengoptimalkan performa website",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "GitHub berfungsi sebagai…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Code editor",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Tempat hosting video tutorial",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Platform repository dan kolaborasi",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Sistem manajemen UI",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI Code Assistant berperan sebagai…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Pengganti developer sepenuhnya",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Alat debugging manual",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Pendamping coding untuk mempercepat proses",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Compiler bahasa pemrograman",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Contoh runtime environment dalam web development adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Chrome DevTools",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Git",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Browser",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "VS Code",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Workflow development membantu developer untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengembangkan kode secara acak",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Memiliki alur kerja sistematis",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengurangi ukuran file gambar",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mendesain layout website",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Folder untuk menyimpan file CSS biasanya diberi nama…",
+      "options": [
+        {
+          "label": "a",
+          "text": "/code",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "/docs",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "/css",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "/db",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Commit pada Git berfungsi sebagai…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Penyimpanan progress kode",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Penghapusan file",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Pembatalan coding",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Penginstalan script",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Deployment adalah proses…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghapus repository",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menjalankan website ke server agar bisa diakses publik",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mendesain wireframe",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat prototipe UI",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Extension yang digunakan untuk menjalankan HTML secara langsung di browser adalah:",
+      "options": [
+        {
+          "label": "a",
+          "text": "GitLens",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Live Server",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Figma Mirror",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Node Preview",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI generator kode yang terintegrasi dengan VS Code di antaranya:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Figma AI",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Codeium",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Blender AI",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Corel AI",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Untuk menyimpan proyek ke GitHub halaman utama perintah awal yang digunakan adalah:",
+      "options": [
+        {
+          "label": "a",
+          "text": "git delete",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "git remove",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "git init",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "git build",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Perintah untuk menyimpan perubahan file agar siap dikirim adalah:",
+      "options": [
+        {
+          "label": "a",
+          "text": "git add .",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "git compile",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "git clear",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "git run",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Untuk mengirim kode ke GitHub digunakan perintah:",
+      "options": [
+        {
+          "label": "a",
+          "text": "git deploy",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "git push",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "git back",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "git continue",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "SSH Key digunakan untuk:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengedit kode",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mengamankan koneksi dengan GitHub",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus repository",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menjalankan browser",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Extension Prettier digunakan untuk:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat animasi",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Membantu format kode",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mencari bug",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menjalankan CSS otomatis",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Folder assets digunakan untuk menyimpan:",
+      "options": [
+        {
+          "label": "a",
+          "text": "File database",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "File gambar atau icon",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "File Cloud storage",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Command terminal",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Struktur file yang benar adalah:",
+      "options": [
+        {
+          "label": "a",
+          "text": "index.html → /python → /db",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "index.html → /css/style.css → /js/script.js",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "style.css → /project → readme.md",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "script.js → cloud → desktop",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI lebih cocok digunakan pada tahap:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Debugging dan auto-generating code",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Deployment server",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "GitHub documentation",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Raster graphic editing",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Tahap pertama setelah mendapatkan desain dari Figma adalah:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Deployment",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Review design file",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Commit code",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Publish repository",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Salah satu manfaat Git dalam kolaborasi adalah:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat UI otomatis",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mendukung tracking perubahan dan rollback",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus branch",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengunci file permanen",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Commit message sebaiknya:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Kosong",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Berisi informasi perubahan",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menggunakan emoji saja",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menggunakan kalimat panjang tanpa konteks",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Contoh commit message yang benar:",
+      "options": [
+        {
+          "label": "a",
+          "text": "\"Fix button spacing issue\"",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "\"123456\"",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "\".\"",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "\"done\"",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Live testing dilakukan dengan:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Browser",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "GitHub Feed",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Excel",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Terminal saja",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Deployment ke GitHub Pages memungkinkan website diakses melalui:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Link hosting publik",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Cloud IDE",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Console offline",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Local host saja",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Responsive testing dapat dilakukan dengan:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Task Manager",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Chrome DevTools",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Adobe PDF Reader",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Command prompt",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI-generated code harus…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Dipakai apa adanya",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Digunakan tanpa pengecekan",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Direview dan diperbaiki manual",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Dibandingkan tanpa implementasi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Struktur folder bertujuan untuk:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat file acak",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menjaga proyek terorganisasi",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus file redundan",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menyembunyikan error",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Salah satu proses coding dengan workflow adalah:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Code → Build → Delete",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Design → Code → Test → Deploy",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Deploy → Design → Code",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "UI → Test → Delete",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI paling efektif digunakan untuk:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghasilkan ide coding",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menginstal laptop",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menghapus file repository",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengalihkan jaringan",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Prompt untuk men-generate base layout website sebaiknya:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Detail dan jelas",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Singkat tidak jelas",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Tanpa konteks",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Kosong",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Contoh prompt AI coding:",
+      "options": [
+        {
+          "label": "a",
+          "text": "\"buat web\"",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "\"Generate responsive landing page with hero, nav, footer.\"",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "\"?\"",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "\"HTML pls\"",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI harus digunakan dengan prinsip:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Copy-paste langsung",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Evaluasi + perbaikan manual",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Skip coding",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Hanya untuk ilustrasi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI membantu meningkatkan:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Kecepatan coding",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Penggunaan file besar",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Error permanen",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Manual debugging offline",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kesalahan umum pengguna AI dalam coding:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memvalidasi output",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Tidak mengecek kesesuaian dengan desain",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Membuat struktur folder",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menggunakan version control",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Output AI harus disesuaikan dengan:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memory PC",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Style guide desain",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Kapasitas server",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Cloud region",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Review kode bertujuan untuk:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menambah error",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menjamin kualitas dan konsistensi",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus branch",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menginstal terminal",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Developer harus tetap menguasai fundamental coding karena:",
+      "options": [
+        {
+          "label": "a",
+          "text": "AI tidak selalu memberikan kode tepat",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "AI bisa mengganti semua developer",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Deployment otomatis sepenuhnya",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Folder tidak diperlukan",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Best practice penggunaan AI:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membiarkan AI bekerja sendiri",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Kolaborasi manusia + AI",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Tidak menggunakan Git",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menghindari testing",
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+[
+    {
+        "id": 1,
+        "user_id": null,
+        "title": "Promo Ramadhan Sale",
+        "body": "Pakai voucher dicount khusus berlaku di bulan ramdhan , hingga 50% potongan",
+        "type": "promo",
+        "data": null,
+        "read_at": "2026-03-23 02:56:43",
+        "created_at": "2026-03-23 02:53:29",
+        "updated_at": "2026-03-23 02:56:43"
+    },
+    {
+        "id": 2,
+        "user_id": null,
+        "title": "Promo Ramadhan Sale",
+        "body": "Pakai voucher dicount khusus berlaku di bulan ramdhan , hingga 50% potongan",
+        "type": "promo",
+        "data": null,
+        "read_at": "2026-03-23 02:56:42",
+        "created_at": "2026-03-23 02:56:27",
+        "updated_at": "2026-03-23 02:56:42"
+    },
+    {
+        "id": 3,
+        "user_id": null,
+        "title": "Maintenance !!",
+        "body": "Yth. Pengguna Platform,\r\n\r\nKami informasikan bahwa platform akan mengalami maintenance terjadwal pada:\r\n\r\n📅 Tanggal: Selasa, 22 April 2025\r\n⏰ Waktu: 00.00 – 06.00 WIB (estimasi)\r\n\r\nSelama proses maintenance berlangsung, platform tidak dapat diakses sementara. Kami mohon maaf atas ketidaknyamanan ini.\r\n\r\nTerima kasih atas pengertian dan kesabaran Anda.",
+        "type": "info",
+        "data": null,
+        "read_at": "2026-03-23 03:11:50",
+        "created_at": "2026-03-23 03:11:43",
+        "updated_at": "2026-03-23 03:11:50"
+    },
+    {
+        "id": 4,
+        "user_id": null,
+        "title": "Test Notifikasi Baru",
+        "body": "Ini notifikasi test untuk badge merah",
+        "type": "info",
+        "data": null,
+        "read_at": "2026-03-23 03:23:17",
+        "created_at": "2026-03-23 03:13:19",
+        "updated_at": "2026-03-23 03:23:17"
+    },
+    {
+        "id": 5,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"UI\/UX Design Masterclass\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"1\", \"transaction_id\": \"9\"}",
+        "read_at": "2026-03-23 03:17:49",
+        "created_at": "2026-03-23 03:17:11",
+        "updated_at": "2026-03-23 03:17:49"
+    },
+    {
+        "id": 6,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Belajar Web Development dari Nol hingga Mahir\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"7\", \"transaction_id\": \"10\"}",
+        "read_at": "2026-03-23 03:55:32",
+        "created_at": "2026-03-23 03:33:05",
+        "updated_at": "2026-03-23 03:55:32"
+    },
+    {
+        "id": 7,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Flutter Mobile Development\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"3\", \"transaction_id\": \"11\"}",
+        "read_at": "2026-03-23 04:02:24",
+        "created_at": "2026-03-23 03:58:11",
+        "updated_at": "2026-03-23 04:02:24"
+    },
+    {
+        "id": 8,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Digital Marketing Fundamentals\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"4\", \"transaction_id\": \"12\"}",
+        "read_at": "2026-03-23 19:05:05",
+        "created_at": "2026-03-23 04:20:47",
+        "updated_at": "2026-03-23 19:05:05"
+    },
+    {
+        "id": 9,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Advanced Design System\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"5\", \"transaction_id\": \"13\"}",
+        "read_at": "2026-03-23 19:05:05",
+        "created_at": "2026-03-23 09:38:37",
+        "updated_at": "2026-03-23 19:05:05"
+    },
+    {
+        "id": 10,
+        "user_id": null,
+        "title": "Kursus Baru Tersedia",
+        "body": "Kursus baru \"Pembuatan Webiste Next JS\" telah tersedia. Cek sekarang!",
+        "type": "course",
+        "data": "{\"course_id\": \"8\"}",
+        "read_at": "2026-03-23 19:04:53",
+        "created_at": "2026-03-23 09:52:20",
+        "updated_at": "2026-03-23 19:04:53"
+    },
+    {
+        "id": 11,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Pembuatan Webiste Next JS\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"8\", \"transaction_id\": \"14\"}",
+        "read_at": "2026-03-23 19:05:05",
+        "created_at": "2026-03-23 09:53:01",
+        "updated_at": "2026-03-23 19:05:05"
+    },
+    {
+        "id": 12,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Bangun Aplikasi Android & iOS\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"1\", \"transaction_id\": \"1\"}",
+        "read_at": "2026-03-24 22:22:50",
+        "created_at": "2026-03-23 20:45:34",
+        "updated_at": "2026-03-24 22:22:50"
+    },
+    {
+        "id": 13,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Dasar UI\/UX Design\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"2\", \"transaction_id\": \"2\"}",
+        "read_at": "2026-03-26 23:19:14",
+        "created_at": "2026-03-25 11:00:17",
+        "updated_at": "2026-03-26 23:19:14"
+    },
+    {
+        "id": 14,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Machine Learning Fundamentals\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"8\", \"transaction_id\": \"3\"}",
+        "read_at": "2026-03-26 23:19:07",
+        "created_at": "2026-03-26 23:18:38",
+        "updated_at": "2026-03-26 23:19:07"
+    },
+    {
+        "id": 15,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Digital Marketing Analytics\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"7\", \"transaction_id\": \"4\"}",
+        "read_at": null,
+        "created_at": "2026-03-27 11:42:48",
+        "updated_at": "2026-03-27 11:42:48"
+    },
+    {
+        "id": 16,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Mobile App Development\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"9\", \"transaction_id\": \"10\"}",
+        "read_at": null,
+        "created_at": "2026-03-27 15:20:30",
+        "updated_at": "2026-03-27 15:20:30"
+    },
+    {
+        "id": 17,
+        "user_id": 5,
+        "title": "Pembayaran Berhasil",
+        "body": "Pembayaran untuk course \"Product Marketing Strategies\" telah berhasil. Selamat belajar!",
+        "type": "transaction",
+        "data": "{\"course_id\": \"5\", \"transaction_id\": \"11\"}",
+        "read_at": null,
+        "created_at": "2026-03-27 15:25:18",
+        "updated_at": "2026-03-27 15:25:18"
+    }
+]

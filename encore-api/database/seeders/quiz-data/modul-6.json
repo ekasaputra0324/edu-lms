@@ -1,0 +1,1005 @@
+{
+  "modul": 6,
+  "questions": [
+    {
+      "question": "Deployment adalah proses…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mendesain UI",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mengunggah website agar bisa diakses publik",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus kode",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat wireframe",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Hosting digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menyimpan dan menjalankan website di internet",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengedit desain",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Membuat animasi",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menghapus repository",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Domain berfungsi sebagai…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Alamat akses website",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Penyimpan database",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Media debugging",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Plugin AI",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Setelah deploy, tahap penting berikutnya adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Testing dan review",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghapus semua file",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Membuat project baru",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Reset server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Optimize dalam pengembangan website berarti…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat ulang project",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Meningkatkan performa kecepatan dan efisiensi",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengganti bahasa coding",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menghapus file CSS",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Cache berfungsi untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghapus data user",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mempercepat pemuatan website dengan menyimpan data sementara",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengubah warna UI",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menggandakan file project",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Minimal testing yang harus dilakukan sebelum deploy adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Responsive testing",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Game testing",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Video rendering",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "3D modeling",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Accessibility testing memastikan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Website bisa digunakan semua pengguna termasuk difabel",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Website hanya berjalan di laptop",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Website offline",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tidak ada server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "CDN digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mempercepat distribusi konten secara global",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Membuat animasi",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengedit typography",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Hanya menyimpan database",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Tools seperti Lighthouse digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengukur performa website",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghapus cookies",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengunci file",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menghasilkan desain otomatis",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "GitHub Pages cocok digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Website statis",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Hosting database besar",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Aplikasi mobile",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Game 3D",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Netlify dan Vercel mendukung deployment…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Manual FTP hanya",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Satu klik dan auto-integrasi Git",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Hanya melalui Docker",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tanpa internet",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "File konfigurasi yang sering digunakan untuk Vercel adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "vercel.json",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "style.css",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "index.php",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "delete.config",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "CDN membantu mengurangi…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Latency loading",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Warna UI",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Commit Git",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Branch repository",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "SEO Optimization dilakukan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat website mudah ditemukan di Google",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghapus akses user",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Debugging internal",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menginstall extension",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Backup server dilakukan agar…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Data tetap aman saat terjadi error",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Website tidak bisa diakses",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "File otomatis terhapus",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tidak ada update",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Error log digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menemukan sumber error",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mendesain font",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menghapus repository",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat elemen visual",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "CDN sering digunakan untuk file seperti…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Gambar, script, font",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Photoshop file",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Video editing",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "UI design file",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Deployment pipeline membantu…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Otomatisasi alur deployment",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengunci browser",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menghapus semua commit",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menonaktifkan server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "API Key harus…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Dirahasiakan dan tidak disimpan di public repository",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Dibagikan ke semua orang",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Dihapus setiap saat",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Ditulis di halaman website",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Bug fixing dilakukan setelah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Testing menemukan error",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "File backup dihapus",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Website didiamkan",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Domain expired",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Responsive testing dilakukan untuk memastikan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Website nyaman di berbagai ukuran layar",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Hanya jalan di 1 browser",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Tidak bisa scroll",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tidak bisa dibuka di HP",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Cross-browser testing dilakukan agar…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Website bekerja di berbagai browser",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Website hanya berjalan di Chrome",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Website tidak dapat diakses publik",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "CSS tidak dipakai",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Accessibility tools membantu mengecek…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Kontras warna, ARIA label, navigasi keyboard",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Jumlah commit",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Branching Git",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Ukuran monitor",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Lighthouse memberikan skor pada kategori berikut kecuali…",
+      "options": [
+        {
+          "label": "a",
+          "text": "User Profile",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Performance",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "SEO",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Accessibility",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Test automation berarti…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Testing dilakukan otomatis dengan tools",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Testing dilakukan manual",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Tidak perlu testing",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Debugging tidak dilakukan",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Stress testing digunakan untuk menguji…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Ketahanan server saat trafik tinggi",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Warna website",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "File desain",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Keyboard kontrol",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "UAT (User Acceptance Testing) memastikan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Website sesuai kebutuhan pengguna",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Website hanya internal",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Tidak bisa diakses publik",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tidak berfungsi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Review coding diperlukan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Meningkatkan konsistensi dan kualitas kode",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghapus repository",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengunci file",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menonaktifkan testing",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Retest dilakukan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Setelah bug diperbaiki",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Sebelum error ditemukan",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Saat project baru dibuat",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tanpa file website",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Lazy loading digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memuat konten hanya saat diperlukan",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghapus file otomatis",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengganti warna CSS",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menghapus cache",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Minification CSS dan JS bertujuan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengurangi ukuran file",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengunci akses",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menghapus script sepenuhnya",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Memperbesar file",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Compressing images membantu…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mempercepat loading website",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghapus hosting",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengganti domain",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuka database",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Analytics digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Melacak perilaku pengguna",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mematikan server",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menghapus SEO",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menonaktifkan testing",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "CDN dapat meningkatkan performa terutama untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Pengguna dari lokasi berbeda",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Pengguna lokal saja",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "File delete testing",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Database offline",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Regular update penting untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Keamanan dan kompatibilitas sistem",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghindari testing",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menghapus backup",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menambah error",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Performance monitoring digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menilai kecepatan dan stabilitas website setelah deploy",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghapus user",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Memblokir domain",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat animasi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI dapat digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Review code, fix bug, dan optimize script",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghapus seluruh project",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengunci file repository",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menonaktifkan server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Continuous improvement berarti…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Website selalu diperbarui untuk lebih baik",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Website tidak pernah diubah",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Domain selalu diganti",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Hosting dihapus",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Best practice setelah deploy adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Monitoring, maintenance, optimize",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Tinggalkan tanpa testing",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Hapus server",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Reset domain",
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}

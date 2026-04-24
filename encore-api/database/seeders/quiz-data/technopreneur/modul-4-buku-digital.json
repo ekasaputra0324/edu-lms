@@ -1,0 +1,52 @@
+{
+  "title": "Quiz Modul 4 - Buku Digital",
+  "description": "Quiz tentang Buku Digital (E-Book)",
+  "time_limit_minutes": 10,
+  "questions": [
+    {
+      "question": "Apa yang dimaksud dengan buku digital (e-book)?",
+      "options": [
+        { "label": "A", "text": "Buku yang hanya bisa dibaca di perpustakaan", "is_correct": false },
+        { "label": "B", "text": "Buku elektronik yang dapat dibaca melalui perangkat digital", "is_correct": true },
+        { "label": "C", "text": "Buku cetak dengan kertas khusus", "is_correct": false },
+        { "label": "D", "text": "Buku yang hanya berisi gambar", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Salah satu keunggulan buku digital dibandingkan buku cetak adalah?",
+      "options": [
+        { "label": "A", "text": "Lebih berat untuk dibawa", "is_correct": false },
+        { "label": "B", "text": "Tidak bisa disalin atau diunduh", "is_correct": false },
+        { "label": "C", "text": "Hemat ruang penyimpanan dan mudah diakses", "is_correct": true },
+        { "label": "D", "text": "Hanya bisa dibaca di komputer", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Fitur apa yang biasanya tersedia dalam buku digital?",
+      "options": [
+        { "label": "A", "text": "Bookmark, pencarian cepat, dan highlight", "is_correct": true },
+        { "label": "B", "text": "Halaman robek dan kertas kusut", "is_correct": false },
+        { "label": "C", "text": "Hanya teks tanpa gambar", "is_correct": false },
+        { "label": "D", "text": "Hanya bisa dibaca sekali", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Fungsi utama buku digital dalam pembelajaran adalah?",
+      "options": [
+        { "label": "A", "text": "Menambah biaya pendidikan", "is_correct": false },
+        { "label": "B", "text": "Menyediakan sumber belajar yang praktis dan interaktif", "is_correct": true },
+        { "label": "C", "text": "Menggantikan guru sepenuhnya", "is_correct": false },
+        { "label": "D", "text": "Mengurangi minat baca siswa", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Mengapa buku digital dianggap ramah lingkungan?",
+      "options": [
+        { "label": "A", "text": "Karena hanya bisa dipakai di sekolah", "is_correct": false },
+        { "label": "B", "text": "Karena mengurangi penggunaan kertas dan percetakan", "is_correct": true },
+        { "label": "C", "text": "Karena tidak memerlukan internet", "is_correct": false },
+        { "label": "D", "text": "Karena tidak bisa dihapus", "is_correct": false }
+      ]
+    }
+  ]
+}

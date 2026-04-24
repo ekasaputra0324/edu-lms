@@ -1,0 +1,92 @@
+name: encore_mobile
+description: "Course marketplace mobile app."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.5.1
+
+  # Navigation
+  go_router: ^14.6.2
+
+  # HTTP Client
+  dio: ^5.7.0
+
+  # Utils
+  json_annotation: ^4.9.0
+  intl: ^0.20.2
+
+  # Storage
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.0.0
+
+  # UI
+  cupertino_icons: ^1.0.8
+  awesome_snackbar_content: ^0.1.4
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  photo_view: ^0.15.0
+  flutter_svg: ^2.2.4
+  lottie: ^3.3.2
+
+  # Media
+  image_picker: ^1.1.2
+  media_kit: ^1.2.6
+  media_kit_video: ^2.0.1
+  media_kit_libs_video: ^1.0.7
+
+  # Firebase & Notifications
+  firebase_core: ^3.12.1
+  firebase_messaging: ^15.2.4
+  flutter_local_notifications: ^18.0.1
+
+  # Google Sign-In
+  google_sign_in: ^6.2.2
+
+  # PDF
+  pdf: ^3.11.1
+  printing: ^5.13.3
+
+  # Misc
+  url_launcher: ^6.3.1
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  flutter_launcher_icons: ^0.14.4
+  # YouTube plays via url_launcher (webview packages crash on iOS 26 sim)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code Generation
+  build_runner: ^2.4.13
+  riverpod_generator: ^2.5.1
+  json_serializable: ^6.8.0
+
+  # Lints
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon-app.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf

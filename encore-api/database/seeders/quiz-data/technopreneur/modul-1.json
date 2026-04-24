@@ -1,0 +1,52 @@
+{
+  "title": "Quiz Modul 1 - Business Model Canvas",
+  "description": "Quiz tentang pengenalan Business Model Canvas (BMC)",
+  "time_limit_minutes": 15,
+  "questions": [
+    {
+      "question": "Apa yang dimaksud dengan Value Proposition dalam Business Model Canvas?",
+      "options": [
+        { "label": "A", "text": "Cara perusahaan mengelola biaya produksinya", "is_correct": false },
+        { "label": "B", "text": "Nilai yang dijanjikan perusahaan kepada pelanggan", "is_correct": true },
+        { "label": "C", "text": "Hubungan antara perusahaan dengan mitra kunci", "is_correct": false },
+        { "label": "D", "text": "Proses distribusi barang kepada pelanggan", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Elemen Customer Segments dalam BMC menjawab pertanyaan:",
+      "options": [
+        { "label": "A", "text": "Siapa pengguna dan siapa pelanggan yang membayar", "is_correct": true },
+        { "label": "B", "text": "Bagaimana perusahaan memperoleh keuntungan", "is_correct": false },
+        { "label": "C", "text": "Masalah apa yang perlu diselesaikan", "is_correct": false },
+        { "label": "D", "text": "Dari mana sumber daya perusahaan berasal", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Dalam contoh perbandingan Trans Luxury dan Ibis, perbedaan utama model bisnis keduanya terletak pada:",
+      "options": [
+        { "label": "A", "text": "Tingkat kemewahan bangunan dan interior saja", "is_correct": false },
+        { "label": "B", "text": "Cara mereka merekrut karyawan", "is_correct": false },
+        { "label": "C", "text": "Nilai yang dihargai pelanggan dan logika bisnis pendapatan", "is_correct": true },
+        { "label": "D", "text": "Lokasi hotel yang strategis", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Channel (saluran) dalam BMC digunakan untuk menjelaskan:",
+      "options": [
+        { "label": "A", "text": "Bagaimana pelanggan menemukan, membeli, dan menggunakan produk", "is_correct": true },
+        { "label": "B", "text": "Dari mana pendapatan utama perusahaan diperoleh", "is_correct": false },
+        { "label": "C", "text": "Siapa saja mitra kunci perusahaan", "is_correct": false },
+        { "label": "D", "text": "Bagaimana struktur biaya perusahaan disusun", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Mengapa Business Model Canvas dianggap mempermudah dalam merancang ide bisnis?",
+      "options": [
+        { "label": "A", "text": "Karena hanya fokus pada keuntungan perusahaan", "is_correct": false },
+        { "label": "B", "text": "Karena disusun dalam bentuk visual yang ringkas dan mudah dipahami", "is_correct": true },
+        { "label": "C", "text": "Karena hanya menggambarkan struktur biaya dan pendapatan", "is_correct": false },
+        { "label": "D", "text": "Karena tidak membutuhkan analisis pelanggan", "is_correct": false }
+      ]
+    }
+  ]
+}

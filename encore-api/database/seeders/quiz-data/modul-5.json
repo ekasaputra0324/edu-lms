@@ -1,0 +1,1005 @@
+{
+  "modul": 5,
+  "questions": [
+    {
+      "question": "Proses mengubah desain menjadi struktur web disebut…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Ideasi",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Prototype thinking",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Convert design to code",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Deployment",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "HTML digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengatur tata letak visual",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Membuat struktur konten",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Membuat animasi",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengelola database",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "CSS berfungsi untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Logika aplikasi",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Styling dan tampilan website",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengatur server",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat tabel database",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "JavaScript dalam website digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Struktur text",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menyimpan file desain",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Interaksi dan logika dinamis",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Rendering server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Semantic HTML digunakan agar…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Kode lebih dekoratif",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Struktur kode mudah dibaca dan SEO-friendly",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Website tidak responsif",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Komponen membingungkan",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "\"Responsive design\" berarti…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tampilan hanya untuk desktop",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Tampilan fleksibel pada berbagai ukuran layar",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Tampilan tanpa navigasi",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tampilan hanya untuk mobile",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Grid dan Flexbox dalam CSS digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Background saja",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Layout dan penataan elemen",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Export gambar",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Debug database",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI dalam coding digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat kode sepenuhnya tanpa revisi",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Membantu generate, optimize, dan debug kode",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus repository",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Install hardware",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Code refactoring bertujuan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat kode lebih berantakan",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Membuat kode lebih rapi, scalable, dan efisien",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengurangi fitur website",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menghapus CSS",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Prototype menjadi acuan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Penulisan skrip film",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Penyusunan struktur dan tampilan kode",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Deployment server",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Backup sistem",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Setelah HTML dibuat, langkah berikutnya adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghapus kode",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menambahkan CSS untuk styling",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Publikasi tanpa pengecekan",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Export gambar",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Pendekatan mobile-first berarti…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mendesain desktop dulu",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mendesain untuk layar kecil terlebih dahulu",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mendesain TV Display dulu",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mendesain tanpa ukuran",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "JavaScript dapat mengontrol elemen dengan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Flexbox",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "DOM manipulation",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Image mapping",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Hosting",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Untuk membuat menu tombol toggle, developer menggunakan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Python",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "JavaScript",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "SQL",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "CSS Grid",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Framework CSS seperti Tailwind digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Model AI",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Utility styling cepat",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Membuat database",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Server management",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Media queries berguna untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Debug server",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menentukan tampilan berdasarkan ukuran layar",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus CSS",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat animasi 3D",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Component-based structure bertujuan agar kode…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tidak dapat digunakan kembali",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Modular dan reusable",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Sulit dipahami",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tidak scalable",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Wireframe digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Testing visual awal sebelum high fidelity",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Hanya dokumentasi",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Deployment",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Debugging",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Class dan ID dalam HTML digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memformat pesan email",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Identifikasi elemen agar bisa diterapkan CSS/JS",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus JavaScript",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengunci folder",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Debugging diperlukan ketika…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Website perguruan tinggi",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Kode tidak berjalan sesuai harapan",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Sudah selesai deploy",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tidak ada error",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Tahap pertama sebelum menulis kode adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Deploy",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Membaca dan memahami desain",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Commit kode",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menambah error",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI-generated code harus…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Langsung dipublikasikan",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Ditinjau, diuji, dan diperbaiki",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Diubah menjadi video",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tidak boleh digunakan",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Workflow yang benar adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Ide→Deploy→Delete",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Design→Code→Test→Deploy",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Publish→Debug→Delete",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Export→Compile→Reset",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Testing responsif dilakukan menggunakan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Command Prompt",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Chrome DevTools",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Spreadsheet",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "VLC",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Live preview saat coding bisa dilakukan melalui fitur…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Live Server",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Hosting AWS",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Corel Draw",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Excel Runtime",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Refactor kode dilakukan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menambah bug",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Efisiensi dan konsistensi",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menyembunyikan error",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menghapus struktur folder",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Document Object Model (DOM) digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memanipulasi elemen web",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Backup server",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Control database",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Export UI",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Jika hasil CSS tidak sesuai desain, langkah pertama adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Deploy",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Debug dan cek layout/grid",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Hapus project",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Buat ulang desain",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Struktur folder yang baik bertujuan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membingungkan developer",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menjaga proyek tertata dan scalable",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghilangkan script",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat error",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Convert desain ke code memerlukan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Hanya CSS",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "HTML, CSS, JavaScript + review manual",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Photoshop",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Hosting",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI paling efektif membantu dalam…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Generate kode awal dan debugging",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Install sistem operasi",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menyembunyikan bug",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat lisensi server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Prompt yang baik untuk AI harus…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Detail, jelas, dan spesifik",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Random",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Kosong",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tanpa konteks",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Contoh prompt yang benar…",
+      "options": [
+        {
+          "label": "a",
+          "text": "\"buat coding\"",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "\"Generate HTML + CSS responsive layout hero, navbar, footer.\"",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "\"Web pls\"",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "\"?\"",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI tidak menggantikan developer karena…",
+      "options": [
+        {
+          "label": "a",
+          "text": "AI tidak bisa debugging",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "AI tetap membutuhkan review manusia",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "AI menolak generate kode",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "AI tidak bisa memformat HTML",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kesalahan umum pengguna AI…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tidak mengecek kesesuaian desain",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Meninjau struktur folder",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Testing responsif",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menggunakan CSS Grid",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Output AI harus disesuaikan dengan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Warna keyboard",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Style guide desain",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Kapasitas RAM",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Browser history",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Evaluasi AI code bertujuan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tambah error",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menjamin kualitas dan konsistensi",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus struktur file",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menghindari testing",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Developer tetap perlu menguasai fundamental coding karena…",
+      "options": [
+        {
+          "label": "a",
+          "text": "AI bisa salah",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "AI selalu sempurna",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Coding tidak diperlukan",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Semua otomasi penuh",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Best practice penggunaan AI adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Copy-paste cepat",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Kolaborasi AI + analisis manusia",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Tidak testing",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tidak review",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI sebaiknya digunakan pada tahap…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Generate, optimize, debug",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Final deploy saja",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Backup file",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Install hardware",
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}

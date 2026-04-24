@@ -1,0 +1,1005 @@
+{
+  "modul": 1,
+  "questions": [
+    {
+      "question": "UI berfokus pada…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Alur pengguna",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Tampilan visual",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Emosi pengguna",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Strategi bisnis",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "UX berfokus pada…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Warna dan tipografi",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Pengalaman pengguna memakai produk",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Jumlah elemen visual",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Animasi pada halaman",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Non-desainer tetap perlu memahami UI/UX karena…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Semua pekerjaan wajib membuat desain",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Agar dapat membuat desain yang mudah digunakan",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Untuk menggantikan peran desainer profesional",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Karena UI/UX tidak membutuhkan skill khusus",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "AI membantu proses UI/UX dengan cara…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat website otomatis tanpa input",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Memberi audit, saran, dan analisis navigasi",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus semua elemen desain",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mendesain tanpa revisi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Audit AI berguna untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mendesain dari nol tanpa manusia",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menganalisis masalah visual dan navigasi",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengatur database website",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengoptimalkan server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Salah satu contoh masalah UI yang sering ditemukan AI adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Hosting lambat",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Spacing tidak konsisten",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Struktur API kurang optimal",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Query SQL terlalu panjang",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "UX bertanya pada pengguna:",
+      "options": [
+        {
+          "label": "a",
+          "text": "\"Apakah warnanya bagus?\"",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "\"Apakah alurnya jelas dan mudah?\"",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "\"Apakah server Anda cepat?\"",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "\"Berapa biaya desain?\"",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "UI berhubungan dengan elemen berikut, kecuali…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Ikon",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Tombol",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Layout",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Harga produk",
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "question": "Hierarki visual bertujuan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat desain lebih berwarna",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mengarahkan perhatian user ke hal terpenting",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengurangi jumlah teks",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Memperbanyak animasi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Elemen besar biasanya dianggap sebagai…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Elemen dekorasi",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Elemen utama",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Elemen yang tidak penting",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Elemen penutup",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Warna kontras digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menyamarkan tombol",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menarik perhatian pengguna",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengisi ruang kosong",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menambah dekorasi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Whitespace digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghemat ruang",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Meningkatkan fokus dan keterbacaan",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menambah lebih banyak elemen",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Memperbanyak gambar",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Tipografi mendukung hierarki visual dengan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menambah gambar baru",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mengatur ukuran heading, subheading, dan body",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghilangkan elemen visual",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengganti layout otomatis",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Posisi elemen di atas halaman cenderung dianggap…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Kurang penting",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Hanya dekorasi",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Lebih penting",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Tidak dibaca user",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Hero section biasanya menampilkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Navigasi dan footer",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "H1, subheadline, dan tombol CTA",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Hanya gambar ilustrasi",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Halaman checkout",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Ikon dalam hierarki visual berfungsi sebagai…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Hiasan saja",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Penguat pesan",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Pengganti semua teks",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Elemen tidak penting",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Jika headline terlalu kecil, dampaknya adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "User bingung mana informasi utama",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "CTA menjadi lebih menarik",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Navigasi menjadi lebih jelas",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Gambar menjadi dominan",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Elemen yang terlalu berdekatan menyebabkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Navigasi semakin cepat",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Ruang terasa rapi",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Desain terasa sesak",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Hierarki semakin jelas",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kontras warna yang lemah berdampak pada…",
+      "options": [
+        {
+          "label": "a",
+          "text": "CTA mudah terlihat",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Teks sulit terbaca",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Navigasi menjadi sederhana",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Spacing otomatis meningkat",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Heading besar berfungsi untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menjadi hiasan",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menandai bagian penting",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Memperpanjang halaman",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengurangi konten",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Navigasi dianggap baik jika…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tersembunyi",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Konsisten dan mudah ditemukan",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Berubah-ubah setiap halaman",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menggunakan istilah teknis",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Idealnya jumlah item menu utama adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "1–2",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "3–4",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "5–7",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "10–12",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Istilah navigasi yang familiar contohnya…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Hubungi Saya",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Tentang",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Beranda",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Semua benar",
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "question": "User flow menggambarkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Jumlah elemen UI",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Perjalanan pengguna dari awal sampai tujuan",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Struktur database",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Ukuran file",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "CTA sebaiknya dibedakan secara visual agar…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tidak terlihat",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Tidak menarik",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mudah menjadi pusat perhatian",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Sama seperti elemen lainnya",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Navigasi yang terlalu banyak menu mengakibatkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "User bingung",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "User lebih cepat memilih",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Hierarki lebih jelas",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Desain lebih minimalis",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Contoh user flow yang benar:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Home → Blog",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Home → Produk → Detail → Checkout",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Checkout → Home → Produk",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Login → Logout → Login",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Navigasi konsisten berarti…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Berada pada posisi sama di setiap halaman",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghilang saat scroll",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Berganti warna otomatis",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Diletakkan di footer",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Navigasi buruk biasanya…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mudah ditemukan",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menggunakan ikon jelas",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Tersembunyi dan membingungkan",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Konsisten",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Tujuan utama navigasi adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghias halaman",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Membantu user menemukan informasi",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menambah halaman baru",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mempercepat animasi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Langkah pertama melakukan audit UI/UX menggunakan AI adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mendesain ulang halaman",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mengunggah screenshot desain",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus layout",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menambah elemen dekoratif",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Prompt audit UI biasanya memeriksa…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Kecepatan server",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Kontras warna, spacing, dan hierarki",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Harga domain",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Struktur API",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Jika AI menemukan spacing tidak konsisten, hal yang harus dilakukan adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengabaikan",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menambah elemen baru",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menyeragamkan jarak antar elemen",
+          "is_correct": true
+        },
+        {
+          "label": "d",
+          "text": "Membuat layout acak",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Setelah AI memberi saran, non-desainer harus…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengikuti semuanya tanpa cek",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mengecek konsistensi dan brand guideline",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menghapus seluruh desain",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Tidak perlu revisi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Saran AI untuk navigasi biasanya terkait…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Jumlah menu",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Warna tombol",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Letak banner",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Jumlah gambar",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Prompt yang tepat untuk mengecek aksesibilitas adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "\"Tambahkan animasi baru.\"",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "\"Cek kontras warna dan ukuran font.\"",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "\"Hapus semua ikon.\"",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "\"Buat layout rumit.\"",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Contoh masalah hierarki visual yang sering ditemukan:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Server lambat",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Headline tidak menonjol",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "URL panjang",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Konten tidak terkait SEO",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Tujuan audit AI adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghilangkan kebutuhan desainer",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Memberikan analisis objektif untuk perbaikan",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengurangi fitur website",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat desain otomatis",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Setelah audit AI, peserta perlu…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memperbaiki hierarki, navigasi, dan spacing",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menghapus semua menu",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menambah banyak warna kontras",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengurangi ukuran font secara ekstrem",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kesimpulan utama dari materi ini adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Non-desainer tidak bisa membuat desain",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Dengan prinsip dasar dan AI, non-desainer bisa membuat desain efektif",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "AI menggantikan semua peran manusia",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "UI tidak penting dalam desain",
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}

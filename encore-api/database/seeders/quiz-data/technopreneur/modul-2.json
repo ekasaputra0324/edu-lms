@@ -1,0 +1,52 @@
+{
+  "title": "Quiz Modul 2 - Aplikasi OMZETKU",
+  "description": "Quiz tentang Aplikasi OMZETKU dan QRIS",
+  "time_limit_minutes": 15,
+  "questions": [
+    {
+      "question": "Apa tujuan utama dari Aplikasi OMZETKU?",
+      "options": [
+        { "label": "A", "text": "Menjual produk secara online di marketplace", "is_correct": false },
+        { "label": "B", "text": "Mempermudah pencatatan dan monitoring omset secara digital", "is_correct": true },
+        { "label": "C", "text": "Menggantikan peran instruktur atau guru dalam membimbing", "is_correct": false },
+        { "label": "D", "text": "Menentukan harga produk yang dijual", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Apa keunggulan Aplikasi OMZETKU dibandingkan pencatatan manual?",
+      "options": [
+        { "label": "A", "text": "Data lebih cepat hilang", "is_correct": false },
+        { "label": "B", "text": "Tidak bisa diakses kapan saja", "is_correct": false },
+        { "label": "C", "text": "Lebih efisien, akurat, dan mudah dipantau", "is_correct": true },
+        { "label": "D", "text": "Hanya bisa digunakan di satu perangkat tertentu", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Fitur apa yang membantu pengguna mencatat transaksi penjualan secara detail, mulai dari produk hingga jumlah pendapatan?",
+      "options": [
+        { "label": "A", "text": "Pencatatan Omset", "is_correct": true },
+        { "label": "B", "text": "Pemantauan Target", "is_correct": false },
+        { "label": "C", "text": "Monitoring Perkembangan", "is_correct": false },
+        { "label": "D", "text": "Validasi Transaksi", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Mengapa integrasi QRIS BNI penting dalam Aplikasi OMZETKU?",
+      "options": [
+        { "label": "A", "text": "Agar pengguna bisa berjualan ke luar negeri", "is_correct": false },
+        { "label": "B", "text": "Untuk validasi otomatis transaksi penjualan yang tercatat", "is_correct": true },
+        { "label": "C", "text": "Supaya aplikasi tidak bisa digunakan tanpa internet", "is_correct": false },
+        { "label": "D", "text": "Untuk mengganti semua jenis pembayaran tunai", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Bagaimana Omsetku App dapat membantu instruktur atau dosen dalam proses pembelajaran kewirausahaan?",
+      "options": [
+        { "label": "A", "text": "Memberikan data omset yang akurat untuk memantau perkembangan peserta", "is_correct": true },
+        { "label": "B", "text": "Menggantikan peran instruktur sepenuhnya", "is_correct": false },
+        { "label": "C", "text": "Membatasi transaksi agar tidak terlalu banyak", "is_correct": false },
+        { "label": "D", "text": "Hanya menampilkan grafik tanpa data detail", "is_correct": false }
+      ]
+    }
+  ]
+}

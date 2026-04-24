@@ -1,0 +1,52 @@
+{
+  "title": "Quiz Modul 4 - G-Book",
+  "description": "Quiz tentang platform GEMA Book (G-Book)",
+  "time_limit_minutes": 10,
+  "questions": [
+    {
+      "question": "Apa itu GEMA Book (G-Book.com)?",
+      "options": [
+        { "label": "A", "text": "Platform belanja online", "is_correct": false },
+        { "label": "B", "text": "Platform buku digital", "is_correct": true },
+        { "label": "C", "text": "Media sosial", "is_correct": false },
+        { "label": "D", "text": "Aplikasi game", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Fitur manakah yang berisi koleksi buku digital yang bisa diakses pengguna?",
+      "options": [
+        { "label": "A", "text": "Home", "is_correct": false },
+        { "label": "B", "text": "Perpustakaan", "is_correct": true },
+        { "label": "C", "text": "Berita", "is_correct": false },
+        { "label": "D", "text": "Contact", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Sebutkan salah satu event yang tersedia di G-Book!",
+      "options": [
+        { "label": "A", "text": "Lomba olahraga", "is_correct": false },
+        { "label": "B", "text": "Web cloud event", "is_correct": true },
+        { "label": "C", "text": "Pasar malam", "is_correct": false },
+        { "label": "D", "text": "Festival kuliner", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Bagian mana di G-Book yang berfungsi untuk menampilkan berita atau informasi kegiatan?",
+      "options": [
+        { "label": "A", "text": "About", "is_correct": false },
+        { "label": "B", "text": "Events", "is_correct": false },
+        { "label": "C", "text": "Berita", "is_correct": true },
+        { "label": "D", "text": "Perpustakaan", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Apa peran penting G-Book dalam literasi digital?",
+      "options": [
+        { "label": "A", "text": "Membantu pembaca menemukan buku baru", "is_correct": true },
+        { "label": "B", "text": "Menyediakan game edukasi", "is_correct": false },
+        { "label": "C", "text": "Menjual peralatan sekolah", "is_correct": false },
+        { "label": "D", "text": "Menyediakan jasa kurir", "is_correct": false }
+      ]
+    }
+  ]
+}

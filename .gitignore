@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+
+# Large files
+*.zip
+
+# Claude Code
+.claude/
+
+# Secrets
+client_secret_*.json
+
+# Python
+__pycache__/
+*.pyc

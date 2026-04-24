@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563910563157",
+    "project_id": "edugaeni-ios",
+    "storage_bucket": "edugaeni-ios.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563910563157:android:2a4cf148434793f1f2cbdc",
+        "android_client_info": {
+          "package_name": "com.edugaeniAndroid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHfNDJuVBhWSa4P7JIK6eljTyrq1MO7B0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

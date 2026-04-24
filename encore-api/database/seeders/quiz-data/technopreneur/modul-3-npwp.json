@@ -1,0 +1,52 @@
+{
+  "title": "Quiz Modul 3 - NPWP",
+  "description": "Quiz tentang Nomor Pokok Wajib Pajak (NPWP)",
+  "time_limit_minutes": 10,
+  "questions": [
+    {
+      "question": "NPWP digunakan untuk\u2026",
+      "options": [
+        { "label": "A", "text": "Administrasi perpajakan", "is_correct": true },
+        { "label": "B", "text": "Mengurus SIM", "is_correct": false },
+        { "label": "C", "text": "Pendaftaran sekolah", "is_correct": false },
+        { "label": "D", "text": "Semua benar", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Syarat utama pembuatan NPWP pribadi untuk WNI adalah\u2026",
+      "options": [
+        { "label": "A", "text": "Kartu Keluarga", "is_correct": false },
+        { "label": "B", "text": "KTP", "is_correct": true },
+        { "label": "C", "text": "Akta Lahir", "is_correct": false },
+        { "label": "D", "text": "Ijazah", "is_correct": false }
+      ]
+    },
+    {
+      "question": "NPWP badan wajib dimiliki oleh\u2026",
+      "options": [
+        { "label": "A", "text": "Pegawai negeri", "is_correct": false },
+        { "label": "B", "text": "Perusahaan atau organisasi", "is_correct": true },
+        { "label": "C", "text": "Mahasiswa", "is_correct": false },
+        { "label": "D", "text": "Anak di bawah umur", "is_correct": false }
+      ]
+    },
+    {
+      "question": "Salah satu kewajiban pemilik NPWP adalah\u2026",
+      "options": [
+        { "label": "A", "text": "Membuat laporan ke RT", "is_correct": false },
+        { "label": "B", "text": "Membayar zakat", "is_correct": false },
+        { "label": "C", "text": "Melaporkan SPT tahunan", "is_correct": true },
+        { "label": "D", "text": "Membayar retribusi parkir", "is_correct": false }
+      ]
+    },
+    {
+      "question": "NPWP pertama kali diterbitkan oleh lembaga\u2026",
+      "options": [
+        { "label": "A", "text": "Bank Indonesia", "is_correct": false },
+        { "label": "B", "text": "Direktorat Jenderal Pajak", "is_correct": true },
+        { "label": "C", "text": "Kementerian Keuangan Daerah", "is_correct": false },
+        { "label": "D", "text": "Badan Pemeriksa Keuangan", "is_correct": false }
+      ]
+    }
+  ]
+}

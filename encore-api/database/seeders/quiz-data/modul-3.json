@@ -1,0 +1,1005 @@
+{
+  "modul": 3,
+  "questions": [
+    {
+      "question": "Tahap prototyping bertujuan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat konsep bisnis baru",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mengubah wireframe menjadi rancangan visual matang",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengatur server website",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menentukan harga produk",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Manfaat menggunakan AI Design Assistant adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghapus peran desainer",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Membantu menghasilkan layout dan rekomendasi desain instan",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Membuat website jadi otomatis online",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengatur database",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Materi ini mengajarkan peserta untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Coding backend",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Mendesain layout landing page profesional",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Membuat animasi video",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Optimasi SEO",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Setelah mengikuti sesi ini, peserta mampu…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memasang server",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Membuat frame landing page di Figma",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Mengelola database",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menulis artikel panjang",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Tujuan kurasi manual setelah AI Design Assistant digunakan adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengubah coding",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Menyesuaikan layout agar estetis dan profesional",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Menentukan harga domain",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mempercepat server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Elemen visual yang akan disusun peserta meliputi…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Hero banner, CTA, card, testimoni",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Server dan database",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Backend API",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "File hosting",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Tools utama yang digunakan untuk prototyping adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Photoshop",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Figma",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Visual Studio",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Sublime Text",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Fitur AI Design Assistant yang membantu layout meliputi…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Generate UI, Suggest Layout, Apply Style",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Compile code",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Hosting management",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Database query",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Plugin opsional untuk mendukung desain adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Autoflow, UIHUT, Color Palettes AI",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "SQL Server",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Node.js",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "AWS CLI",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Struktur header landing page meliputi…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Logo, navigation menu, CTA button",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Card fitur",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Testimoni",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Footer",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Hero Section biasanya berisi…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Headline, subheadline, ilustrasi, CTA utama",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Footer",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Navigation menu",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Grid card",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Value Proposition biasanya menampilkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "3–4 keuntungan utama dengan ikon pendukung",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Navigation menu",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Hero illustration",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Footer link",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Features Section umumnya berisi…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Card informasi dan gambar pendukung",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Headline",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Footer",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "CTA button",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Testimoni / Social Proof biasanya menampilkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Foto pengguna, nama, pekerjaan, kutipan pendek",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Grid card",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Header",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Footer",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Ukuran frame standar untuk website di Figma adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "1024 px width",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "1440 px width",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "800 px width",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "1920 px width",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Grid yang digunakan pada frame adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "8-column grid",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "12-column grid",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "16-column grid",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "10-column grid",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Margin dan gutter yang umum digunakan adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Margin 50 px, gutter 10 px",
+          "is_correct": false
+        },
+        {
+          "label": "b",
+          "text": "Margin 120 px, gutter 24 px",
+          "is_correct": true
+        },
+        {
+          "label": "c",
+          "text": "Margin 20 px, gutter 20 px",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Margin 200 px, gutter 50 px",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Fungsi grid dalam prototyping adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Mengatur layout dan alignment elemen secara konsisten",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Membuat warna lebih cerah",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengatur animasi",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengganti font otomatis",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Frame digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat canvas kerja untuk seluruh halaman",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengatur server",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menulis kode",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengunggah file",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Gutter dalam grid berfungsi untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memberi jarak antar kolom agar layout rapi",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengatur warna",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menentukan font",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat animasi",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Prompt yang tepat untuk generate layout landing page adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "\"Generate a clean modern landing page layout with hero, features, testimonials, and CTA\"",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "\"Create database for website\"",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "\"Optimize server speed\"",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "\"Write CSS code automatically\"",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Output AI Generate Layout biasanya berisi…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Hero section, grid card fitur, testimoni, footer dasar",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Hosting setup",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "SQL query",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Domain registration",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Prompt Apply Style digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Memberikan style visual, warna, tipografi, dan elevation pada card",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Menyusun grid",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menghubungkan CTA",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat footer",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Prompt untuk Copywriting UI biasanya digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menulis headline atau teks hero",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengatur margin",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Membuat grid",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menentukan gutter",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Contoh headline AI untuk digital learning platform adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "\"Belajar Lebih Cepat, Lebih Cerdas, dan Lebih Fleksibel.\"",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "\"Welcome to Database Server\"",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "\"Click Here to Register\"",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "\"Footer Information\"",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Fungsi Generate Layout AI adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat struktur awal landing page secara instan",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengubah server",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Membuat database",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengedit gambar",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Fungsi Generate Style AI adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menentukan warna, button, tipografi, dan elemen visual konsisten",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Mengatur margin",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menghubungkan CTA",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Membuat header",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Fungsi Generate Text AI adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Membuat konten teks UI seperti headline atau call-to-action",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Membuat grid",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Membuat spacing",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Mengatur plugin",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Hero Section sebaiknya memiliki…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Headline besar 48–72 px, subheadline readable 18–24 px, CTA eye-catching, ilustrasi relevan",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Footer",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Grid card",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Navigation menu",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Value Proposition sebaiknya menggunakan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Grid 3–4 kolom dengan ikon sederhana",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Grid 1 kolom",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Footer",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "CTA besar",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Features Section harus…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Kombinasi teks + gambar, spacing konsisten, hirarki visual jelas",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Footer",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Header",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "CTA besar",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Testimoni biasanya menampilkan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Foto pengguna, nama, pekerjaan, quote pendek",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Hero illustration",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Grid card",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Button CTA",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "CTA Section akhir menggunakan…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Background berbeda, tombol besar, gradient atau soft solid color",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Footer",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Grid card",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Hero",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Fungsi prototyping di Figma adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menghubungkan elemen antar halaman dan menambahkan animasi",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Membuat grid",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menentukan warna",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menulis kode",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Animasi yang bisa digunakan pada prototyping Figma adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Smart animate dan Dissolve",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Fade database",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Grid slide",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Button hover server",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Present Mode digunakan untuk…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Menguji prototype interaktif",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Membuat grid",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengatur margin",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menentukan font",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Latihan pertama praktikum adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Generate Layout bertema \"Platform Belajar Online\"",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Membuat grid",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Mengatur margin",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menulis database",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Latihan kedua praktikum adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Apply Theme minimalis dengan warna biru muda",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Membuat footer",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Menambahkan card",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menghubungkan CTA",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Latihan ketiga praktikum adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Manual Improvement: spacing, alignment, tipografi",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Generate Layout",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Apply Theme",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Copywriting",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "question": "Latihan keempat praktikum adalah…",
+      "options": [
+        {
+          "label": "a",
+          "text": "Prototype CTA → halaman registrasi",
+          "is_correct": true
+        },
+        {
+          "label": "b",
+          "text": "Generate Text",
+          "is_correct": false
+        },
+        {
+          "label": "c",
+          "text": "Apply Style",
+          "is_correct": false
+        },
+        {
+          "label": "d",
+          "text": "Menulis headline",
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}

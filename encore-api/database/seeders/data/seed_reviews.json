@@ -1,0 +1,83 @@
+[
+    {
+        "id": 1,
+        "user_id": 5,
+        "course_id": 1,
+        "rating": 5,
+        "comment": "Sesuai dengan apa yang diajarkan di industri dan relvan",
+        "created_at": "2026-03-23 22:26:35",
+        "updated_at": "2026-03-23 22:26:35"
+    },
+    {
+        "id": 2,
+        "user_id": 5,
+        "course_id": 2,
+        "rating": 4,
+        "comment": "Pembelajaran sangat mantap",
+        "created_at": "2026-03-25 11:05:48",
+        "updated_at": "2026-03-25 11:05:48"
+    },
+    {
+        "id": 3,
+        "user_id": 2,
+        "course_id": 3,
+        "rating": 5,
+        "comment": "Materinya sangat terstruktur dan mudah dipahami. Sangat recommended!",
+        "created_at": "2026-03-26 04:55:31",
+        "updated_at": "2026-03-26 04:55:31"
+    },
+    {
+        "id": 4,
+        "user_id": 2,
+        "course_id": 4,
+        "rating": 5,
+        "comment": "Instrukturnya kompeten dan penjelasannya jelas. Worth it banget.",
+        "created_at": "2026-03-26 04:55:31",
+        "updated_at": "2026-03-26 04:55:31"
+    },
+    {
+        "id": 5,
+        "user_id": 2,
+        "course_id": 5,
+        "rating": 4,
+        "comment": "Bagus untuk pemula. Penjelasan step by step.",
+        "created_at": "2026-03-26 04:55:31",
+        "updated_at": "2026-03-26 04:55:31"
+    },
+    {
+        "id": 6,
+        "user_id": 2,
+        "course_id": 6,
+        "rating": 5,
+        "comment": "Kursus terbaik yang pernah saya ikuti. Langsung bisa dipraktekkan.",
+        "created_at": "2026-03-26 04:55:31",
+        "updated_at": "2026-03-26 04:55:31"
+    },
+    {
+        "id": 7,
+        "user_id": 2,
+        "course_id": 7,
+        "rating": 4,
+        "comment": "Materi lengkap dan up to date. Quiz-nya juga menantang.",
+        "created_at": "2026-03-26 04:55:31",
+        "updated_at": "2026-03-26 04:55:31"
+    },
+    {
+        "id": 8,
+        "user_id": 2,
+        "course_id": 8,
+        "rating": 5,
+        "comment": "Pengenalan AI yang sangat komprehensif. Cocok banget buat pemula.",
+        "created_at": "2026-03-26 05:14:18",
+        "updated_at": "2026-03-26 05:14:18"
+    },
+    {
+        "id": 9,
+        "user_id": 2,
+        "course_id": 9,
+        "rating": 4,
+        "comment": "Project-based learning yang seru. Langsung bikin app sendiri!",
+        "created_at": "2026-03-26 05:14:18",
+        "updated_at": "2026-03-26 05:14:18"
+    }
+]

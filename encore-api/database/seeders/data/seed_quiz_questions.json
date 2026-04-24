@@ -1,0 +1,2252 @@
+[
+    {
+        "id": 9,
+        "quiz_id": 3,
+        "question": "Apa yang dimaksud dengan Machine Learning?",
+        "image": null,
+        "order": 0,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 10,
+        "quiz_id": 3,
+        "question": "Manakah yang termasuk jenis Supervised Learning?",
+        "image": null,
+        "order": 1,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 11,
+        "quiz_id": 3,
+        "question": "Apa perbedaan utama antara Supervised dan Unsupervised Learning?",
+        "image": null,
+        "order": 2,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 12,
+        "quiz_id": 3,
+        "question": "Apa itu overfitting dalam Machine Learning?",
+        "image": null,
+        "order": 3,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 13,
+        "quiz_id": 3,
+        "question": "Dataset biasanya dibagi menjadi berapa bagian untuk melatih model ML?",
+        "image": null,
+        "order": 4,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 14,
+        "quiz_id": 3,
+        "question": "Algoritma mana yang digunakan untuk masalah klasifikasi?",
+        "image": null,
+        "order": 5,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 15,
+        "quiz_id": 3,
+        "question": "Apa fungsi dari feature engineering?",
+        "image": null,
+        "order": 6,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 16,
+        "quiz_id": 3,
+        "question": "Library Python mana yang paling populer untuk Machine Learning?",
+        "image": null,
+        "order": 7,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 17,
+        "quiz_id": 3,
+        "question": "Apa itu Neural Network?",
+        "image": null,
+        "order": 8,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 18,
+        "quiz_id": 3,
+        "question": "Metrik apa yang digunakan untuk mengukur performa model klasifikasi?",
+        "image": null,
+        "order": 9,
+        "created_at": "2026-03-27 13:01:45",
+        "updated_at": "2026-03-27 13:01:45"
+    },
+    {
+        "id": 19,
+        "quiz_id": 4,
+        "question": "UI berfokus pada…",
+        "image": null,
+        "order": 1,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 20,
+        "quiz_id": 4,
+        "question": "UX berfokus pada…",
+        "image": null,
+        "order": 2,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 21,
+        "quiz_id": 4,
+        "question": "Non-desainer tetap perlu memahami UI\/UX karena…",
+        "image": null,
+        "order": 3,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 22,
+        "quiz_id": 4,
+        "question": "AI membantu proses UI\/UX dengan cara…",
+        "image": null,
+        "order": 4,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 23,
+        "quiz_id": 4,
+        "question": "Audit AI berguna untuk…",
+        "image": null,
+        "order": 5,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 24,
+        "quiz_id": 4,
+        "question": "Salah satu contoh masalah UI yang sering ditemukan AI adalah…",
+        "image": null,
+        "order": 6,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 25,
+        "quiz_id": 4,
+        "question": "UX bertanya pada pengguna:",
+        "image": null,
+        "order": 7,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 26,
+        "quiz_id": 4,
+        "question": "UI berhubungan dengan elemen berikut, kecuali…",
+        "image": null,
+        "order": 8,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 27,
+        "quiz_id": 4,
+        "question": "Hierarki visual bertujuan untuk…",
+        "image": null,
+        "order": 9,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 28,
+        "quiz_id": 4,
+        "question": "Elemen besar biasanya dianggap sebagai…",
+        "image": null,
+        "order": 10,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 29,
+        "quiz_id": 4,
+        "question": "Warna kontras digunakan untuk…",
+        "image": null,
+        "order": 11,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 30,
+        "quiz_id": 4,
+        "question": "Whitespace digunakan untuk…",
+        "image": null,
+        "order": 12,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 31,
+        "quiz_id": 4,
+        "question": "Tipografi mendukung hierarki visual dengan…",
+        "image": null,
+        "order": 13,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 32,
+        "quiz_id": 4,
+        "question": "Posisi elemen di atas halaman cenderung dianggap…",
+        "image": null,
+        "order": 14,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 33,
+        "quiz_id": 4,
+        "question": "Hero section biasanya menampilkan…",
+        "image": null,
+        "order": 15,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 34,
+        "quiz_id": 4,
+        "question": "Ikon dalam hierarki visual berfungsi sebagai…",
+        "image": null,
+        "order": 16,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 35,
+        "quiz_id": 4,
+        "question": "Jika headline terlalu kecil, dampaknya adalah…",
+        "image": null,
+        "order": 17,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 36,
+        "quiz_id": 4,
+        "question": "Elemen yang terlalu berdekatan menyebabkan…",
+        "image": null,
+        "order": 18,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:14:36"
+    },
+    {
+        "id": 37,
+        "quiz_id": 4,
+        "question": "Kontras warna yang lemah berdampak pada…",
+        "image": null,
+        "order": 19,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 38,
+        "quiz_id": 4,
+        "question": "Heading besar berfungsi untuk…",
+        "image": null,
+        "order": 20,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 39,
+        "quiz_id": 4,
+        "question": "Navigasi dianggap baik jika…",
+        "image": null,
+        "order": 21,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 40,
+        "quiz_id": 4,
+        "question": "Idealnya jumlah item menu utama adalah…",
+        "image": null,
+        "order": 22,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 41,
+        "quiz_id": 4,
+        "question": "Istilah navigasi yang familiar contohnya…",
+        "image": null,
+        "order": 23,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 42,
+        "quiz_id": 4,
+        "question": "User flow menggambarkan…",
+        "image": null,
+        "order": 24,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 43,
+        "quiz_id": 4,
+        "question": "CTA sebaiknya dibedakan secara visual agar…",
+        "image": null,
+        "order": 25,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 44,
+        "quiz_id": 4,
+        "question": "Navigasi yang terlalu banyak menu mengakibatkan…",
+        "image": null,
+        "order": 26,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 45,
+        "quiz_id": 4,
+        "question": "Contoh user flow yang benar:",
+        "image": null,
+        "order": 27,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 46,
+        "quiz_id": 4,
+        "question": "Navigasi konsisten berarti…",
+        "image": null,
+        "order": 28,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 47,
+        "quiz_id": 4,
+        "question": "Navigasi buruk biasanya…",
+        "image": null,
+        "order": 29,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 48,
+        "quiz_id": 4,
+        "question": "Tujuan utama navigasi adalah…",
+        "image": null,
+        "order": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 49,
+        "quiz_id": 4,
+        "question": "Langkah pertama melakukan audit UI\/UX menggunakan AI adalah…",
+        "image": null,
+        "order": 31,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 50,
+        "quiz_id": 4,
+        "question": "Prompt audit UI biasanya memeriksa…",
+        "image": null,
+        "order": 32,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 51,
+        "quiz_id": 4,
+        "question": "Jika AI menemukan spacing tidak konsisten, hal yang harus dilakukan adalah…",
+        "image": null,
+        "order": 33,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 52,
+        "quiz_id": 4,
+        "question": "Setelah AI memberi saran, non-desainer harus…",
+        "image": null,
+        "order": 34,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 53,
+        "quiz_id": 4,
+        "question": "Saran AI untuk navigasi biasanya terkait…",
+        "image": null,
+        "order": 35,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 54,
+        "quiz_id": 4,
+        "question": "Prompt yang tepat untuk mengecek aksesibilitas adalah…",
+        "image": null,
+        "order": 36,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 55,
+        "quiz_id": 4,
+        "question": "Contoh masalah hierarki visual yang sering ditemukan:",
+        "image": null,
+        "order": 37,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 56,
+        "quiz_id": 4,
+        "question": "Tujuan audit AI adalah…",
+        "image": null,
+        "order": 38,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 57,
+        "quiz_id": 4,
+        "question": "Setelah audit AI, peserta perlu…",
+        "image": null,
+        "order": 39,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 58,
+        "quiz_id": 4,
+        "question": "Kesimpulan utama dari materi ini adalah…",
+        "image": null,
+        "order": 40,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 59,
+        "quiz_id": 5,
+        "question": "Peran AI dalam proses desain modern adalah…",
+        "image": null,
+        "order": 1,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 60,
+        "quiz_id": 5,
+        "question": "Meski AI membantu, apa yang tetap penting dilakukan desainer?",
+        "image": null,
+        "order": 2,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 61,
+        "quiz_id": 5,
+        "question": "Output AI tidak boleh digunakan jika…",
+        "image": null,
+        "order": 3,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 62,
+        "quiz_id": 5,
+        "question": "Tahap awal sebelum membuat UI disebut…",
+        "image": null,
+        "order": 4,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 63,
+        "quiz_id": 5,
+        "question": "Dalam ideasi, target pengguna dibutuhkan untuk…",
+        "image": null,
+        "order": 5,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 64,
+        "quiz_id": 5,
+        "question": "Moodboard digital biasanya digunakan untuk…",
+        "image": null,
+        "order": 6,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 65,
+        "quiz_id": 5,
+        "question": "Ideasi bertujuan untuk…",
+        "image": null,
+        "order": 7,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 66,
+        "quiz_id": 5,
+        "question": "Prompt ideasi yang tepat berisi…",
+        "image": null,
+        "order": 8,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 67,
+        "quiz_id": 5,
+        "question": "Contoh output AI dari prompt ideasi adalah…",
+        "image": null,
+        "order": 9,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 68,
+        "quiz_id": 5,
+        "question": "Moodboard AI membantu menghasilkan…",
+        "image": null,
+        "order": 10,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 69,
+        "quiz_id": 5,
+        "question": "Dalam ideasi, desainer harus…",
+        "image": null,
+        "order": 11,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 70,
+        "quiz_id": 5,
+        "question": "Gaya visual minimalis biasanya ditandai dengan…",
+        "image": null,
+        "order": 12,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 71,
+        "quiz_id": 5,
+        "question": "Tone warna ditentukan pada tahap…",
+        "image": null,
+        "order": 13,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 72,
+        "quiz_id": 5,
+        "question": "Hasil brainstorming konsep biasanya berbentuk…",
+        "image": null,
+        "order": 14,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 73,
+        "quiz_id": 5,
+        "question": "Struktur visual meliputi…",
+        "image": null,
+        "order": 15,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 74,
+        "quiz_id": 5,
+        "question": "Sitemap digunakan untuk…",
+        "image": null,
+        "order": 16,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 75,
+        "quiz_id": 5,
+        "question": "Prompt untuk sitemap yang benar: \"Buatkan sitemap website berita…\" menghasilkan…",
+        "image": null,
+        "order": 17,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 76,
+        "quiz_id": 5,
+        "question": "Wireframe adalah…",
+        "image": null,
+        "order": 18,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 77,
+        "quiz_id": 5,
+        "question": "Wireframe low-fidelity biasanya menampilkan…",
+        "image": null,
+        "order": 19,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 78,
+        "quiz_id": 5,
+        "question": "AI dapat membuat wireframe berdasarkan…",
+        "image": null,
+        "order": 20,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 79,
+        "quiz_id": 5,
+        "question": "Sitemap membantu desainer untuk…",
+        "image": null,
+        "order": 21,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 80,
+        "quiz_id": 5,
+        "question": "Layout awal pada wireframe biasanya berisi…",
+        "image": null,
+        "order": 22,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 81,
+        "quiz_id": 5,
+        "question": "Wireframe digunakan sebelum…",
+        "image": null,
+        "order": 23,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 82,
+        "quiz_id": 5,
+        "question": "Sitemap yang terlalu rumit berdampak pada…",
+        "image": null,
+        "order": 24,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 83,
+        "quiz_id": 5,
+        "question": "Palet warna harmonis dapat menggunakan skema…",
+        "image": null,
+        "order": 25,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 84,
+        "quiz_id": 5,
+        "question": "Monochromatic berarti…",
+        "image": null,
+        "order": 26,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 85,
+        "quiz_id": 5,
+        "question": "AI dapat memberikan rekomendasi palet warna, tetapi desainer harus…",
+        "image": null,
+        "order": 27,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 86,
+        "quiz_id": 5,
+        "question": "Kontras warna sangat penting untuk…",
+        "image": null,
+        "order": 28,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 87,
+        "quiz_id": 5,
+        "question": "Jumlah font ideal dalam satu desain adalah…",
+        "image": null,
+        "order": 29,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 88,
+        "quiz_id": 5,
+        "question": "Font heading biasanya menggunakan gaya yang…",
+        "image": null,
+        "order": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 89,
+        "quiz_id": 5,
+        "question": "Kombinasi font yang direkomendasikan AI biasanya adalah…",
+        "image": null,
+        "order": 31,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 90,
+        "quiz_id": 5,
+        "question": "Spacing bertujuan untuk…",
+        "image": null,
+        "order": 32,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 91,
+        "quiz_id": 5,
+        "question": "Sistem spacing modern menggunakan…",
+        "image": null,
+        "order": 33,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 92,
+        "quiz_id": 5,
+        "question": "Section padding yang umum pada desain clean adalah…",
+        "image": null,
+        "order": 34,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 93,
+        "quiz_id": 5,
+        "question": "Line-height yang direkomendasikan AI untuk teks adalah…",
+        "image": null,
+        "order": 35,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 94,
+        "quiz_id": 5,
+        "question": "Desainer perlu mengkurasi spacing AI dengan memastikan…",
+        "image": null,
+        "order": 36,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 95,
+        "quiz_id": 5,
+        "question": "Urutan workflow optimal adalah…",
+        "image": null,
+        "order": 37,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 96,
+        "quiz_id": 5,
+        "question": "Kurasi manual dilakukan terutama untuk…",
+        "image": null,
+        "order": 38,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 97,
+        "quiz_id": 5,
+        "question": "Saat AI memberi hasil wireframe, desainer harus…",
+        "image": null,
+        "order": 39,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 98,
+        "quiz_id": 5,
+        "question": "Kesimpulan utama dari materi ini adalah…",
+        "image": null,
+        "order": 40,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 99,
+        "quiz_id": 6,
+        "question": "Tahap prototyping bertujuan untuk…",
+        "image": null,
+        "order": 1,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 100,
+        "quiz_id": 6,
+        "question": "Manfaat menggunakan AI Design Assistant adalah…",
+        "image": null,
+        "order": 2,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 101,
+        "quiz_id": 6,
+        "question": "Materi ini mengajarkan peserta untuk…",
+        "image": null,
+        "order": 3,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 102,
+        "quiz_id": 6,
+        "question": "Setelah mengikuti sesi ini, peserta mampu…",
+        "image": null,
+        "order": 4,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 103,
+        "quiz_id": 6,
+        "question": "Tujuan kurasi manual setelah AI Design Assistant digunakan adalah…",
+        "image": null,
+        "order": 5,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 104,
+        "quiz_id": 6,
+        "question": "Elemen visual yang akan disusun peserta meliputi…",
+        "image": null,
+        "order": 6,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 105,
+        "quiz_id": 6,
+        "question": "Tools utama yang digunakan untuk prototyping adalah…",
+        "image": null,
+        "order": 7,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 106,
+        "quiz_id": 6,
+        "question": "Fitur AI Design Assistant yang membantu layout meliputi…",
+        "image": null,
+        "order": 8,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 107,
+        "quiz_id": 6,
+        "question": "Plugin opsional untuk mendukung desain adalah…",
+        "image": null,
+        "order": 9,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 108,
+        "quiz_id": 6,
+        "question": "Struktur header landing page meliputi…",
+        "image": null,
+        "order": 10,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 109,
+        "quiz_id": 6,
+        "question": "Hero Section biasanya berisi…",
+        "image": null,
+        "order": 11,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 110,
+        "quiz_id": 6,
+        "question": "Value Proposition biasanya menampilkan…",
+        "image": null,
+        "order": 12,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 111,
+        "quiz_id": 6,
+        "question": "Features Section umumnya berisi…",
+        "image": null,
+        "order": 13,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 112,
+        "quiz_id": 6,
+        "question": "Testimoni \/ Social Proof biasanya menampilkan…",
+        "image": null,
+        "order": 14,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 113,
+        "quiz_id": 6,
+        "question": "Ukuran frame standar untuk website di Figma adalah…",
+        "image": null,
+        "order": 15,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 114,
+        "quiz_id": 6,
+        "question": "Grid yang digunakan pada frame adalah…",
+        "image": null,
+        "order": 16,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 115,
+        "quiz_id": 6,
+        "question": "Margin dan gutter yang umum digunakan adalah…",
+        "image": null,
+        "order": 17,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 116,
+        "quiz_id": 6,
+        "question": "Fungsi grid dalam prototyping adalah…",
+        "image": null,
+        "order": 18,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 117,
+        "quiz_id": 6,
+        "question": "Frame digunakan untuk…",
+        "image": null,
+        "order": 19,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 118,
+        "quiz_id": 6,
+        "question": "Gutter dalam grid berfungsi untuk…",
+        "image": null,
+        "order": 20,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 119,
+        "quiz_id": 6,
+        "question": "Prompt yang tepat untuk generate layout landing page adalah…",
+        "image": null,
+        "order": 21,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 120,
+        "quiz_id": 6,
+        "question": "Output AI Generate Layout biasanya berisi…",
+        "image": null,
+        "order": 22,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 121,
+        "quiz_id": 6,
+        "question": "Prompt Apply Style digunakan untuk…",
+        "image": null,
+        "order": 23,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 122,
+        "quiz_id": 6,
+        "question": "Prompt untuk Copywriting UI biasanya digunakan untuk…",
+        "image": null,
+        "order": 24,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 123,
+        "quiz_id": 6,
+        "question": "Contoh headline AI untuk digital learning platform adalah…",
+        "image": null,
+        "order": 25,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 124,
+        "quiz_id": 6,
+        "question": "Fungsi Generate Layout AI adalah…",
+        "image": null,
+        "order": 26,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 125,
+        "quiz_id": 6,
+        "question": "Fungsi Generate Style AI adalah…",
+        "image": null,
+        "order": 27,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 126,
+        "quiz_id": 6,
+        "question": "Fungsi Generate Text AI adalah…",
+        "image": null,
+        "order": 28,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 127,
+        "quiz_id": 6,
+        "question": "Hero Section sebaiknya memiliki…",
+        "image": null,
+        "order": 29,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 128,
+        "quiz_id": 6,
+        "question": "Value Proposition sebaiknya menggunakan…",
+        "image": null,
+        "order": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 129,
+        "quiz_id": 6,
+        "question": "Features Section harus…",
+        "image": null,
+        "order": 31,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 130,
+        "quiz_id": 6,
+        "question": "Testimoni biasanya menampilkan…",
+        "image": null,
+        "order": 32,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 131,
+        "quiz_id": 6,
+        "question": "CTA Section akhir menggunakan…",
+        "image": null,
+        "order": 33,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 132,
+        "quiz_id": 6,
+        "question": "Fungsi prototyping di Figma adalah…",
+        "image": null,
+        "order": 34,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 133,
+        "quiz_id": 6,
+        "question": "Animasi yang bisa digunakan pada prototyping Figma adalah…",
+        "image": null,
+        "order": 35,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 134,
+        "quiz_id": 6,
+        "question": "Present Mode digunakan untuk…",
+        "image": null,
+        "order": 36,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 135,
+        "quiz_id": 6,
+        "question": "Latihan pertama praktikum adalah…",
+        "image": null,
+        "order": 37,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 136,
+        "quiz_id": 6,
+        "question": "Latihan kedua praktikum adalah…",
+        "image": null,
+        "order": 38,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 137,
+        "quiz_id": 6,
+        "question": "Latihan ketiga praktikum adalah…",
+        "image": null,
+        "order": 39,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 138,
+        "quiz_id": 6,
+        "question": "Latihan keempat praktikum adalah…",
+        "image": null,
+        "order": 40,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 139,
+        "quiz_id": 7,
+        "question": "Development environment digunakan untuk…",
+        "image": null,
+        "order": 1,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 140,
+        "quiz_id": 7,
+        "question": "VS Code termasuk jenis…",
+        "image": null,
+        "order": 2,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 141,
+        "quiz_id": 7,
+        "question": "Version control digunakan untuk…",
+        "image": null,
+        "order": 3,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 142,
+        "quiz_id": 7,
+        "question": "GitHub berfungsi sebagai…",
+        "image": null,
+        "order": 4,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 143,
+        "quiz_id": 7,
+        "question": "AI Code Assistant berperan sebagai…",
+        "image": null,
+        "order": 5,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 144,
+        "quiz_id": 7,
+        "question": "Contoh runtime environment dalam web development adalah…",
+        "image": null,
+        "order": 6,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 145,
+        "quiz_id": 7,
+        "question": "Workflow development membantu developer untuk…",
+        "image": null,
+        "order": 7,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 146,
+        "quiz_id": 7,
+        "question": "Folder untuk menyimpan file CSS biasanya diberi nama…",
+        "image": null,
+        "order": 8,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 147,
+        "quiz_id": 7,
+        "question": "Commit pada Git berfungsi sebagai…",
+        "image": null,
+        "order": 9,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 148,
+        "quiz_id": 7,
+        "question": "Deployment adalah proses…",
+        "image": null,
+        "order": 10,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 149,
+        "quiz_id": 7,
+        "question": "Extension yang digunakan untuk menjalankan HTML secara langsung di browser adalah:",
+        "image": null,
+        "order": 11,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 150,
+        "quiz_id": 7,
+        "question": "AI generator kode yang terintegrasi dengan VS Code di antaranya:",
+        "image": null,
+        "order": 12,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 151,
+        "quiz_id": 7,
+        "question": "Untuk menyimpan proyek ke GitHub halaman utama perintah awal yang digunakan adalah:",
+        "image": null,
+        "order": 13,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 152,
+        "quiz_id": 7,
+        "question": "Perintah untuk menyimpan perubahan file agar siap dikirim adalah:",
+        "image": null,
+        "order": 14,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 153,
+        "quiz_id": 7,
+        "question": "Untuk mengirim kode ke GitHub digunakan perintah:",
+        "image": null,
+        "order": 15,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 154,
+        "quiz_id": 7,
+        "question": "SSH Key digunakan untuk:",
+        "image": null,
+        "order": 16,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 155,
+        "quiz_id": 7,
+        "question": "Extension Prettier digunakan untuk:",
+        "image": null,
+        "order": 17,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 156,
+        "quiz_id": 7,
+        "question": "Folder assets digunakan untuk menyimpan:",
+        "image": null,
+        "order": 18,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 157,
+        "quiz_id": 7,
+        "question": "Struktur file yang benar adalah:",
+        "image": null,
+        "order": 19,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 158,
+        "quiz_id": 7,
+        "question": "AI lebih cocok digunakan pada tahap:",
+        "image": null,
+        "order": 20,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 159,
+        "quiz_id": 7,
+        "question": "Tahap pertama setelah mendapatkan desain dari Figma adalah:",
+        "image": null,
+        "order": 21,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 160,
+        "quiz_id": 7,
+        "question": "Salah satu manfaat Git dalam kolaborasi adalah:",
+        "image": null,
+        "order": 22,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 161,
+        "quiz_id": 7,
+        "question": "Commit message sebaiknya:",
+        "image": null,
+        "order": 23,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 162,
+        "quiz_id": 7,
+        "question": "Contoh commit message yang benar:",
+        "image": null,
+        "order": 24,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 163,
+        "quiz_id": 7,
+        "question": "Live testing dilakukan dengan:",
+        "image": null,
+        "order": 25,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 164,
+        "quiz_id": 7,
+        "question": "Deployment ke GitHub Pages memungkinkan website diakses melalui:",
+        "image": null,
+        "order": 26,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 165,
+        "quiz_id": 7,
+        "question": "Responsive testing dapat dilakukan dengan:",
+        "image": null,
+        "order": 27,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 166,
+        "quiz_id": 7,
+        "question": "AI-generated code harus…",
+        "image": null,
+        "order": 28,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 167,
+        "quiz_id": 7,
+        "question": "Struktur folder bertujuan untuk:",
+        "image": null,
+        "order": 29,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 168,
+        "quiz_id": 7,
+        "question": "Salah satu proses coding dengan workflow adalah:",
+        "image": null,
+        "order": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 169,
+        "quiz_id": 7,
+        "question": "AI paling efektif digunakan untuk:",
+        "image": null,
+        "order": 31,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 170,
+        "quiz_id": 7,
+        "question": "Prompt untuk men-generate base layout website sebaiknya:",
+        "image": null,
+        "order": 32,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 171,
+        "quiz_id": 7,
+        "question": "Contoh prompt AI coding:",
+        "image": null,
+        "order": 33,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 172,
+        "quiz_id": 7,
+        "question": "AI harus digunakan dengan prinsip:",
+        "image": null,
+        "order": 34,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 173,
+        "quiz_id": 7,
+        "question": "AI membantu meningkatkan:",
+        "image": null,
+        "order": 35,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 174,
+        "quiz_id": 7,
+        "question": "Kesalahan umum pengguna AI dalam coding:",
+        "image": null,
+        "order": 36,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 175,
+        "quiz_id": 7,
+        "question": "Output AI harus disesuaikan dengan:",
+        "image": null,
+        "order": 37,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 176,
+        "quiz_id": 7,
+        "question": "Review kode bertujuan untuk:",
+        "image": null,
+        "order": 38,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 177,
+        "quiz_id": 7,
+        "question": "Developer harus tetap menguasai fundamental coding karena:",
+        "image": null,
+        "order": 39,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 178,
+        "quiz_id": 7,
+        "question": "Best practice penggunaan AI:",
+        "image": null,
+        "order": 40,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 179,
+        "quiz_id": 8,
+        "question": "Proses mengubah desain menjadi struktur web disebut…",
+        "image": null,
+        "order": 1,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 180,
+        "quiz_id": 8,
+        "question": "HTML digunakan untuk…",
+        "image": null,
+        "order": 2,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 181,
+        "quiz_id": 8,
+        "question": "CSS berfungsi untuk…",
+        "image": null,
+        "order": 3,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 182,
+        "quiz_id": 8,
+        "question": "JavaScript dalam website digunakan untuk…",
+        "image": null,
+        "order": 4,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 183,
+        "quiz_id": 8,
+        "question": "Semantic HTML digunakan agar…",
+        "image": null,
+        "order": 5,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 184,
+        "quiz_id": 8,
+        "question": "\"Responsive design\" berarti…",
+        "image": null,
+        "order": 6,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 185,
+        "quiz_id": 8,
+        "question": "Grid dan Flexbox dalam CSS digunakan untuk…",
+        "image": null,
+        "order": 7,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 186,
+        "quiz_id": 8,
+        "question": "AI dalam coding digunakan untuk…",
+        "image": null,
+        "order": 8,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 187,
+        "quiz_id": 8,
+        "question": "Code refactoring bertujuan untuk…",
+        "image": null,
+        "order": 9,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 188,
+        "quiz_id": 8,
+        "question": "Prototype menjadi acuan untuk…",
+        "image": null,
+        "order": 10,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 189,
+        "quiz_id": 8,
+        "question": "Setelah HTML dibuat, langkah berikutnya adalah…",
+        "image": null,
+        "order": 11,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 190,
+        "quiz_id": 8,
+        "question": "Pendekatan mobile-first berarti…",
+        "image": null,
+        "order": 12,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 191,
+        "quiz_id": 8,
+        "question": "JavaScript dapat mengontrol elemen dengan…",
+        "image": null,
+        "order": 13,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 192,
+        "quiz_id": 8,
+        "question": "Untuk membuat menu tombol toggle, developer menggunakan…",
+        "image": null,
+        "order": 14,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 193,
+        "quiz_id": 8,
+        "question": "Framework CSS seperti Tailwind digunakan untuk…",
+        "image": null,
+        "order": 15,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 194,
+        "quiz_id": 8,
+        "question": "Media queries berguna untuk…",
+        "image": null,
+        "order": 16,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 195,
+        "quiz_id": 8,
+        "question": "Component-based structure bertujuan agar kode…",
+        "image": null,
+        "order": 17,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 196,
+        "quiz_id": 8,
+        "question": "Wireframe digunakan untuk…",
+        "image": null,
+        "order": 18,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 197,
+        "quiz_id": 8,
+        "question": "Class dan ID dalam HTML digunakan untuk…",
+        "image": null,
+        "order": 19,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 198,
+        "quiz_id": 8,
+        "question": "Debugging diperlukan ketika…",
+        "image": null,
+        "order": 20,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 199,
+        "quiz_id": 8,
+        "question": "Tahap pertama sebelum menulis kode adalah…",
+        "image": null,
+        "order": 21,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 200,
+        "quiz_id": 8,
+        "question": "AI-generated code harus…",
+        "image": null,
+        "order": 22,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 201,
+        "quiz_id": 8,
+        "question": "Workflow yang benar adalah…",
+        "image": null,
+        "order": 23,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 202,
+        "quiz_id": 8,
+        "question": "Testing responsif dilakukan menggunakan…",
+        "image": null,
+        "order": 24,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 203,
+        "quiz_id": 8,
+        "question": "Live preview saat coding bisa dilakukan melalui fitur…",
+        "image": null,
+        "order": 25,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 204,
+        "quiz_id": 8,
+        "question": "Refactor kode dilakukan untuk…",
+        "image": null,
+        "order": 26,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 205,
+        "quiz_id": 8,
+        "question": "Document Object Model (DOM) digunakan untuk…",
+        "image": null,
+        "order": 27,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 206,
+        "quiz_id": 8,
+        "question": "Jika hasil CSS tidak sesuai desain, langkah pertama adalah…",
+        "image": null,
+        "order": 28,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 207,
+        "quiz_id": 8,
+        "question": "Struktur folder yang baik bertujuan untuk…",
+        "image": null,
+        "order": 29,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 208,
+        "quiz_id": 8,
+        "question": "Convert desain ke code memerlukan…",
+        "image": null,
+        "order": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 209,
+        "quiz_id": 8,
+        "question": "AI paling efektif membantu dalam…",
+        "image": null,
+        "order": 31,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 210,
+        "quiz_id": 8,
+        "question": "Prompt yang baik untuk AI harus…",
+        "image": null,
+        "order": 32,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 211,
+        "quiz_id": 8,
+        "question": "Contoh prompt yang benar…",
+        "image": null,
+        "order": 33,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 212,
+        "quiz_id": 8,
+        "question": "AI tidak menggantikan developer karena…",
+        "image": null,
+        "order": 34,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 213,
+        "quiz_id": 8,
+        "question": "Kesalahan umum pengguna AI…",
+        "image": null,
+        "order": 35,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 214,
+        "quiz_id": 8,
+        "question": "Output AI harus disesuaikan dengan…",
+        "image": null,
+        "order": 36,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 215,
+        "quiz_id": 8,
+        "question": "Evaluasi AI code bertujuan untuk…",
+        "image": null,
+        "order": 37,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 216,
+        "quiz_id": 8,
+        "question": "Developer tetap perlu menguasai fundamental coding karena…",
+        "image": null,
+        "order": 38,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 217,
+        "quiz_id": 8,
+        "question": "Best practice penggunaan AI adalah…",
+        "image": null,
+        "order": 39,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 218,
+        "quiz_id": 8,
+        "question": "AI sebaiknya digunakan pada tahap…",
+        "image": null,
+        "order": 40,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 219,
+        "quiz_id": 9,
+        "question": "Deployment adalah proses…",
+        "image": null,
+        "order": 1,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 220,
+        "quiz_id": 9,
+        "question": "Hosting digunakan untuk…",
+        "image": null,
+        "order": 2,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 221,
+        "quiz_id": 9,
+        "question": "Domain berfungsi sebagai…",
+        "image": null,
+        "order": 3,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 222,
+        "quiz_id": 9,
+        "question": "Setelah deploy, tahap penting berikutnya adalah…",
+        "image": null,
+        "order": 4,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 223,
+        "quiz_id": 9,
+        "question": "Optimize dalam pengembangan website berarti…",
+        "image": null,
+        "order": 5,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 224,
+        "quiz_id": 9,
+        "question": "Cache berfungsi untuk…",
+        "image": null,
+        "order": 6,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 225,
+        "quiz_id": 9,
+        "question": "Minimal testing yang harus dilakukan sebelum deploy adalah…",
+        "image": null,
+        "order": 7,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 226,
+        "quiz_id": 9,
+        "question": "Accessibility testing memastikan…",
+        "image": null,
+        "order": 8,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 227,
+        "quiz_id": 9,
+        "question": "CDN digunakan untuk…",
+        "image": null,
+        "order": 9,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 228,
+        "quiz_id": 9,
+        "question": "Tools seperti Lighthouse digunakan untuk…",
+        "image": null,
+        "order": 10,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 229,
+        "quiz_id": 9,
+        "question": "GitHub Pages cocok digunakan untuk…",
+        "image": null,
+        "order": 11,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 230,
+        "quiz_id": 9,
+        "question": "Netlify dan Vercel mendukung deployment…",
+        "image": null,
+        "order": 12,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 231,
+        "quiz_id": 9,
+        "question": "File konfigurasi yang sering digunakan untuk Vercel adalah…",
+        "image": null,
+        "order": 13,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 232,
+        "quiz_id": 9,
+        "question": "CDN membantu mengurangi…",
+        "image": null,
+        "order": 14,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 233,
+        "quiz_id": 9,
+        "question": "SEO Optimization dilakukan untuk…",
+        "image": null,
+        "order": 15,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 234,
+        "quiz_id": 9,
+        "question": "Backup server dilakukan agar…",
+        "image": null,
+        "order": 16,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 235,
+        "quiz_id": 9,
+        "question": "Error log digunakan untuk…",
+        "image": null,
+        "order": 17,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 236,
+        "quiz_id": 9,
+        "question": "CDN sering digunakan untuk file seperti…",
+        "image": null,
+        "order": 18,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 237,
+        "quiz_id": 9,
+        "question": "Deployment pipeline membantu…",
+        "image": null,
+        "order": 19,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 238,
+        "quiz_id": 9,
+        "question": "API Key harus…",
+        "image": null,
+        "order": 20,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 239,
+        "quiz_id": 9,
+        "question": "Bug fixing dilakukan setelah…",
+        "image": null,
+        "order": 21,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 240,
+        "quiz_id": 9,
+        "question": "Responsive testing dilakukan untuk memastikan…",
+        "image": null,
+        "order": 22,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 241,
+        "quiz_id": 9,
+        "question": "Cross-browser testing dilakukan agar…",
+        "image": null,
+        "order": 23,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 242,
+        "quiz_id": 9,
+        "question": "Accessibility tools membantu mengecek…",
+        "image": null,
+        "order": 24,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 243,
+        "quiz_id": 9,
+        "question": "Lighthouse memberikan skor pada kategori berikut kecuali…",
+        "image": null,
+        "order": 25,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 244,
+        "quiz_id": 9,
+        "question": "Test automation berarti…",
+        "image": null,
+        "order": 26,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 245,
+        "quiz_id": 9,
+        "question": "Stress testing digunakan untuk menguji…",
+        "image": null,
+        "order": 27,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 246,
+        "quiz_id": 9,
+        "question": "UAT (User Acceptance Testing) memastikan…",
+        "image": null,
+        "order": 28,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 247,
+        "quiz_id": 9,
+        "question": "Review coding diperlukan untuk…",
+        "image": null,
+        "order": 29,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 248,
+        "quiz_id": 9,
+        "question": "Retest dilakukan…",
+        "image": null,
+        "order": 30,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 249,
+        "quiz_id": 9,
+        "question": "Lazy loading digunakan untuk…",
+        "image": null,
+        "order": 31,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 250,
+        "quiz_id": 9,
+        "question": "Minification CSS dan JS bertujuan untuk…",
+        "image": null,
+        "order": 32,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 251,
+        "quiz_id": 9,
+        "question": "Compressing images membantu…",
+        "image": null,
+        "order": 33,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 252,
+        "quiz_id": 9,
+        "question": "Analytics digunakan untuk…",
+        "image": null,
+        "order": 34,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 253,
+        "quiz_id": 9,
+        "question": "CDN dapat meningkatkan performa terutama untuk…",
+        "image": null,
+        "order": 35,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 254,
+        "quiz_id": 9,
+        "question": "Regular update penting untuk…",
+        "image": null,
+        "order": 36,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 255,
+        "quiz_id": 9,
+        "question": "Performance monitoring digunakan untuk…",
+        "image": null,
+        "order": 37,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 256,
+        "quiz_id": 9,
+        "question": "AI dapat digunakan untuk…",
+        "image": null,
+        "order": 38,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 257,
+        "quiz_id": 9,
+        "question": "Continuous improvement berarti…",
+        "image": null,
+        "order": 39,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 258,
+        "quiz_id": 9,
+        "question": "Best practice setelah deploy adalah…",
+        "image": null,
+        "order": 40,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    }
+]

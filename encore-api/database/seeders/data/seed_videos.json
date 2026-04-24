@@ -1,0 +1,189 @@
+[
+    {
+        "id": 1,
+        "name": "Apa itu mobile development?",
+        "link": null,
+        "file": null,
+        "bunny_video_id": "95c97229-1dfd-4266-9131-a23ab787181f",
+        "desc": "Hei, selamat datang di kelas Mobile Development! Di video pertama ini kita bakal ngobrol santai dulu soal apa sih sebenernya mobile development itu, kenapa penting banget di era sekarang, dan peluang karir apa aja yang bisa kamu kejar setelah menguasainya.",
+        "duration": 2,
+        "created_at": "2026-03-23 20:33:46",
+        "updated_at": "2026-03-23 20:33:46"
+    },
+    {
+        "id": 2,
+        "name": "Native vs Cross-Platform, Pilih Mana?",
+        "link": null,
+        "file": null,
+        "bunny_video_id": "a577ee7d-7058-413e-88c7-7cd8d873aec6",
+        "desc": "Pernah bingung bedanya native sama cross-platform? Tenang, di sini kita bahas tuntas keduanya — mulai dari kelebihan, kekurangan, sampai kenapa kita milih Flutter sebagai tools utama di kelas ini.",
+        "duration": 2,
+        "created_at": "2026-03-23 20:33:50",
+        "updated_at": "2026-03-23 20:33:50"
+    },
+    {
+        "id": 3,
+        "name": "Setup Environment Flutter",
+        "link": null,
+        "file": null,
+        "bunny_video_id": "5dd21c31-e6d3-4741-bb92-2f49d5c21ab8",
+        "desc": "Saatnya tangan kita mulai kerja! Di video ini kita bakal install Flutter SDK, Android Studio, dan VS Code bareng-bareng. Ikutin langkah-langkahnya pelan-pelan, dijamin bisa kok!",
+        "duration": 2,
+        "created_at": "2026-03-23 20:33:53",
+        "updated_at": "2026-03-23 20:33:53"
+    },
+    {
+        "id": 4,
+        "name": "Jalankan Proyek Flutter Pertamamu",
+        "link": null,
+        "file": null,
+        "bunny_video_id": "519d5486-6fec-447f-8401-ccbdadd6761c",
+        "desc": "Yeay, saatnya bikin proyek Flutter pertama! Kita bakal jalanin aplikasi \"Hello World\" di emulator dan lihat hasilnya langsung. Seru banget, ini momen pertama kamu jadi mobile developer!",
+        "duration": 2,
+        "created_at": "2026-03-23 20:33:57",
+        "updated_at": "2026-03-23 20:33:57"
+    },
+    {
+        "id": 5,
+        "name": "Intro to UI\/UX Design",
+        "link": null,
+        "file": null,
+        "bunny_video_id": "d8149453-e945-4ad0-92f6-c1c8c8042447",
+        "desc": "Pengenalan dasar UI\/UX Design",
+        "duration": 1,
+        "created_at": "2026-03-25 10:30:27",
+        "updated_at": "2026-03-25 10:30:27"
+    },
+    {
+        "id": 6,
+        "name": "Pengenalan",
+        "link": null,
+        "file": null,
+        "bunny_video_id": "9e893c7f-eb3e-4f52-90e1-10a2c8b328a8",
+        "desc": null,
+        "duration": null,
+        "created_at": "2026-03-27 11:38:31",
+        "updated_at": "2026-03-27 11:38:31"
+    },
+    {
+        "id": 7,
+        "name": "Introducing",
+        "link": null,
+        "file": "videos\/design-to-web\/introduction.mov",
+        "bunny_video_id": "2eac6d82-80da-4455-9ed1-2c76c7c525f5",
+        "desc": "Video pengantar program Design to Website: Build Your First Web with AI. Menjelaskan tujuan program, kurikulum, dan apa yang akan dipelajari.",
+        "duration": 1,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:19:11"
+    },
+    {
+        "id": 8,
+        "name": "Prinsip Dasar UI\/UX untuk Non-Desainer",
+        "link": null,
+        "file": "videos\/design-to-web\/modul-1.mp4",
+        "bunny_video_id": "84d7e002-4830-4b8a-9110-17ca3310cdf0",
+        "desc": "Membahas perbedaan UI dan UX, prinsip hierarki visual (ukuran, warna, posisi, whitespace, tipografi), navigasi, user flow, dan cara menggunakan AI untuk audit UI\/UX.",
+        "duration": 12,
+        "created_at": "2026-03-27 23:14:36",
+        "updated_at": "2026-03-27 23:19:32"
+    },
+    {
+        "id": 9,
+        "name": "Ideasi, Struktur Visual & Kurasi Elemen Visual",
+        "link": null,
+        "file": "videos\/design-to-web\/modul-2.mp4",
+        "bunny_video_id": "edb09097-46e6-4c74-b0c8-035d6efca174",
+        "desc": "Brainstorming konsep dengan AI, pembuatan moodboard, generasi sitemap, wireframing, prinsip warna (analogous, complementary, triadic), pemilihan tipografi, dan sistem spacing.",
+        "duration": 13,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:19:51"
+    },
+    {
+        "id": 10,
+        "name": "Kurasi Warna, Font, dan Spacing",
+        "link": null,
+        "file": "videos\/design-to-web\/modul-2-part2.mp4",
+        "bunny_video_id": "987afba4-f9a6-4963-a321-f8d002b0a8a8",
+        "desc": "Lanjutan pembahasan tentang kurasi elemen visual: palette warna, font pairing, heading hierarchy, dan spacing menggunakan 8px grid system.",
+        "duration": 12,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:20:20"
+    },
+    {
+        "id": 11,
+        "name": "Designing the Website Prototype",
+        "link": null,
+        "file": null,
+        "bunny_video_id": null,
+        "desc": "Materi tentang struktur landing page, membuat frame & grid di Figma (1440px, 12-column grid), menggunakan AI Design Assistant untuk layout generation, styling & UI copywriting, dan interactive prototyping.",
+        "duration": 0,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:14:37"
+    },
+    {
+        "id": 12,
+        "name": "Introduction & Overview Development Environment",
+        "link": null,
+        "file": "videos\/design-to-web\/modul-4-materi-1.mp4",
+        "bunny_video_id": "6a30c222-9d31-447f-9364-0e0287974b9d",
+        "desc": "Pengenalan development environment: apa itu, mengapa penting (produktivitas, pencegahan error, kolaborasi), 4 tools utama (VS Code, Git\/GitHub, AI code generator, Browser DevTools).",
+        "duration": 9,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:20:33"
+    },
+    {
+        "id": 13,
+        "name": "Instalasi dan Konfigurasi VS Code",
+        "link": null,
+        "file": "videos\/design-to-web\/modul-4-materi-2.mp4",
+        "bunny_video_id": "bb352898-23a5-458c-b476-da7416d35b45",
+        "desc": "Langkah-langkah download & install VS Code, tour interface, instalasi 5 extension penting (Live Server, Prettier, HTML CSS Support, Auto Rename Tag, Indent Rainbow), konfigurasi settings, dan testing dengan file HTML pertama.",
+        "duration": 24,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:21:08"
+    },
+    {
+        "id": 14,
+        "name": "Git & GitHub Setup",
+        "link": null,
+        "file": "videos\/design-to-web\/modul-4-materi-3.mp4",
+        "bunny_video_id": "99eae991-0e54-40e9-9a82-f2f7357a73d9",
+        "desc": "Konsep version control, instalasi Git, konfigurasi identity, membuat akun GitHub, Git workflow (add → commit → push → pull), cloning repository, dan membuat repository pertama.",
+        "duration": 9,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:21:17"
+    },
+    {
+        "id": 15,
+        "name": "Introduction HTML, CSS, JavaScript",
+        "link": null,
+        "file": "videos\/design-to-web\/modul-5-materi-1.mp4",
+        "bunny_video_id": "9a381be2-ac4b-4a72-8730-0103ba1178fe",
+        "desc": "Trinity of web development: HTML (struktur), CSS (style), JavaScript (behavior). Overview tag HTML, kemampuan CSS (layout, effects), use case JavaScript (click handling, form validation), dan bagaimana AI membantu coding.",
+        "duration": 20,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:21:33"
+    },
+    {
+        "id": 16,
+        "name": "Deployment & Hosting",
+        "link": null,
+        "file": "videos\/design-to-web\/modul-6-materi-1.mp4",
+        "bunny_video_id": "f38c0fc2-8a46-4bd7-9df4-61cfaa355fbf",
+        "desc": "Pre-deployment checklist, standar folder structure, deployment ke GitHub Pages\/Netlify\/Vercel, responsive testing, code optimization (image compression, CSS\/JS minification), SEO optimization, Lighthouse audit, dan dokumentasi.",
+        "duration": 12,
+        "created_at": "2026-03-27 23:14:37",
+        "updated_at": "2026-03-27 23:21:44"
+    },
+    {
+        "id": 17,
+        "name": "Sambutan - Pak Gatot",
+        "link": null,
+        "file": null,
+        "bunny_video_id": "83354f2c-16e7-4965-8054-91f92bdb9561",
+        "desc": "Sambutan dan pengantar dari Pak Gatot untuk kursus Design to Website: Build Your First Web with AI.",
+        "duration": 5,
+        "created_at": "2026-03-28 14:32:03",
+        "updated_at": "2026-03-28 14:32:03"
+    }
+]

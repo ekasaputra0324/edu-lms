@@ -1,0 +1,13 @@
+[
+    {
+        "relation": ["delegate_permission/common.handle_all_urls"],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.example.encore_mobile",
+            "sha256_cert_fingerprints": [
+                "0C:4B:92:95:FE:AE:E0:20:EC:17:E5:A8:67:09:DA:5A:B6:F3:83:3B:E0:C3:2F:12:B9:49:98:E4:1D:6C:ED:6D",
+                "F0:AB:C8:7A:F7:8E:07:F1:50:10:D1:ED:F9:4F:07:7D:AB:EF:D0:79:E3:14:F5:81:7B:C7:0E:85:4C:48:B2:CF"
+            ]
+        }
+    }
+]

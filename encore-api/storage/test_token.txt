@@ -1,0 +1,1 @@
+{"name":"test-token","abilities":["*"],"expires_at":null,"tokenable_id":"f4c17ac6-d848-4f21-9fb5-46662d11d992","tokenable_type":"App\\Models\\User","updated_at":"2025-10-18T05:03:06.000000Z","created_at":"2025-10-18T05:03:06.000000Z","id":2}
